@@ -1,0 +1,848 @@
+{
+ "home-interior": [
+  {
+   "slug": "interior-style",
+   "name": "Interior Style",
+   "icon": "style",
+   "images": [
+    "living-rattan",
+    "living-arch",
+    "decor-corner",
+    "console-brass"
+   ],
+   "intro": "We help you settle on a style that suits how your family lives, whether that is warm contemporary, Indian modern, Scandinavian calm or a richer classic look, and then carry it through every room.",
+   "includes": [
+    "Mood boards and reference sessions",
+    "Colour, material and texture palette",
+    "Furniture and decor direction",
+    "3D views of key rooms before execution"
+   ],
+   "materials": "Laminates, veneers, fabrics, stone, metal accents and paint finishes chosen as one coherent palette.",
+   "idealFor": "New homes, full renovations and families who want the house to feel consistent from door to balcony.",
+   "url": "services/home-interior/interior-style/"
+  },
+  {
+   "slug": "wardrobes-and-loft",
+   "name": "Wardrobes And Loft",
+   "icon": "wardrobe",
+   "images": [
+    "wardrobe-shelves",
+    "wardrobe-wood",
+    "bedroom-white",
+    "bedroom-timber"
+   ],
+   "intro": "Floor-to-ceiling wardrobes and lofts planned around what you actually store: sarees, suits, linen, suitcases and the things you only need once a year.",
+   "includes": [
+    "Hinged, sliding and walk-in wardrobe layouts",
+    "Loft units for seasonal storage",
+    "Internal accessories: drawers, trouser pull-outs, saree racks",
+    "Soft-close hardware and handle options"
+   ],
+   "materials": "BWP plywood or HDHMR carcass, laminate, acrylic, veneer or lacquered glass shutters.",
+   "idealFor": "Bedrooms of every size, including compact apartment rooms where every centimetre counts.",
+   "url": "services/home-interior/wardrobes-and-loft/"
+  },
+  {
+   "slug": "crockery-unit",
+   "name": "Crockery Unit",
+   "icon": "crockery",
+   "images": [
+    "kitchen-classic",
+    "living-sideboard",
+    "console-mirror",
+    "living-shelves"
+   ],
+   "intro": "Crockery units that display your best pieces behind glass and hide everyday storage below, sized for your dining space.",
+   "includes": [
+    "Glass-front display with profile lighting",
+    "Closed storage for serveware",
+    "Bar or tea counter options",
+    "Matching finishes with dining and kitchen"
+   ],
+   "materials": "Plywood carcass with veneer or laminate, toughened or fluted glass, aluminium profile shutters.",
+   "idealFor": "Dining areas, open kitchens and living rooms that need storage without looking crowded.",
+   "url": "services/home-interior/crockery-unit/"
+  },
+  {
+   "slug": "living-room-interior",
+   "name": "Living Room Interior",
+   "icon": "sofa",
+   "images": [
+    "living-modern",
+    "living-warm",
+    "living-airy",
+    "living-grey"
+   ],
+   "intro": "The living room sets the tone of your home. We plan seating, TV wall, lighting and storage so the room works for daily life and for guests.",
+   "includes": [
+    "Furniture layout and circulation",
+    "TV wall and display storage",
+    "False ceiling and lighting plan",
+    "Curtains, rugs and decor styling"
+   ],
+   "materials": "Wall panelling, veneer, laminate, fabric upholstery, gypsum ceiling and LED lighting.",
+   "idealFor": "Apartments, independent houses and villas.",
+   "url": "services/home-interior/living-room-interior/"
+  },
+  {
+   "slug": "electrical-and-plumbing-work",
+   "name": "Electrical and Plumbing Work",
+   "icon": "plug",
+   "images": [
+    "electrician",
+    "kitchen-sink",
+    "bath-tap",
+    "electrician-2"
+   ],
+   "intro": "Safe, neat electrical and plumbing work coordinated with your interior drawings, so switches, lights, taps and points land exactly where the design needs them.",
+   "includes": [
+    "Electrical point layout and load planning",
+    "Concealed conduit and wiring",
+    "Plumbing for kitchen and bathrooms",
+    "Testing before handover"
+   ],
+   "materials": "ISI-marked wires, modular switches, CPVC and UPVC pipes, branded fittings.",
+   "idealFor": "Renovations and new homes where interior work and services must be planned together.",
+   "url": "services/home-interior/electrical-and-plumbing-work/"
+  },
+  {
+   "slug": "bathroom-interior",
+   "name": "Bathroom Interior",
+   "icon": "bath",
+   "images": [
+    "bath-shower",
+    "bath-stone",
+    "bath-tub",
+    "bath-white"
+   ],
+   "intro": "Bathrooms planned for daily comfort and easy cleaning, with good drainage, slip-resistant floors and storage that stays dry.",
+   "includes": [
+    "Layout planning and waterproofing",
+    "Tile, vanity and mirror selection",
+    "Shower partitions",
+    "Sanitaryware and fittings coordination"
+   ],
+   "materials": "Vitrified and anti-skid tiles, quartz or stone counters, PVC or WPC vanities, toughened glass.",
+   "idealFor": "Master and common bathrooms, powder rooms and full bathroom renovations.",
+   "url": "services/home-interior/bathroom-interior/"
+  },
+  {
+   "slug": "wallpaper-design",
+   "name": "WallPaper Design",
+   "icon": "wallpaper",
+   "images": [
+    "wall-art",
+    "living-teal",
+    "living-navy",
+    "study-green"
+   ],
+   "intro": "Wallpaper and wall textures that add depth to one wall or a whole room, chosen for Indian humidity and installed cleanly.",
+   "includes": [
+    "Pattern and colour selection",
+    "Sample viewing at site",
+    "Wall preparation",
+    "Professional installation"
+   ],
+   "materials": "Vinyl, non-woven and fabric-backed wallpapers, textured paints.",
+   "idealFor": "Feature walls in living rooms, bedrooms, kids' rooms and office receptions.",
+   "url": "services/home-interior/wallpaper-design/"
+  },
+  {
+   "slug": "modular-kitchen-design",
+   "name": "Modular Kitchen Design",
+   "icon": "kitchen",
+   "images": [
+    "kitchen-lshape",
+    "kitchen-pendant",
+    "kitchen-island",
+    "kitchen-white"
+   ],
+   "intro": "Modular kitchens designed around Indian cooking: space for the mixer and grinder, tall units for groceries, a chimney that clears tadka smoke and counters at a comfortable height.",
+   "includes": [
+    "L, U, parallel, straight and island layouts",
+    "Tall units, corner solutions and pull-outs",
+    "Chimney, hob and appliance planning",
+    "Counter tops and backsplash"
+   ],
+   "materials": "BWP plywood or HDHMR, acrylic, laminate, PU or glass shutters, quartz or granite counters.",
+   "idealFor": "Apartments and independent homes, from compact kitchens to open island kitchens.",
+   "url": "services/home-interior/modular-kitchen-design/"
+  },
+  {
+   "slug": "tv-unit",
+   "name": "TV Unit",
+   "icon": "tv",
+   "images": [
+    "tv-shelves",
+    "living-grey",
+    "living-tv-wall",
+    "living-ceiling"
+   ],
+   "intro": "TV units that hide wires, set boxes and routers, with storage and display shelves that suit the size of your wall.",
+   "includes": [
+    "Wall-mounted and floor-standing units",
+    "Concealed cable management",
+    "Back panels in veneer, fluted or stone finish",
+    "Accent and profile lighting"
+   ],
+   "materials": "Plywood with laminate or veneer, fluted panels, stone-look panels, LED profiles.",
+   "idealFor": "Living rooms, family lounges and bedrooms.",
+   "url": "services/home-interior/tv-unit/"
+  },
+  {
+   "slug": "outdoor-utility-area-space-planning",
+   "name": "Outdoor Utility Area Space Planning",
+   "icon": "leaf",
+   "images": [
+    "garden",
+    "exterior-day",
+    "exterior-tree",
+    "exterior-dusk"
+   ],
+   "intro": "Utility areas, balconies and outdoor corners planned for washing, drying, storage and a little greenery.",
+   "includes": [
+    "Washing machine and sink planning",
+    "Weather-proof storage",
+    "Drying solutions",
+    "Balcony seating and planters"
+   ],
+   "materials": "WPC and aluminium units, outdoor-grade fittings, anti-skid tiles.",
+   "idealFor": "Apartment utility balconies, terraces and independent house backyards.",
+   "url": "services/home-interior/outdoor-utility-area-space-planning/"
+  },
+  {
+   "slug": "dining-room-interior",
+   "name": "Dining Room Interior",
+   "icon": "dining",
+   "images": [
+    "dining-green",
+    "dining-nook",
+    "dining-stair",
+    "living-dining"
+   ],
+   "intro": "Dining spaces sized for your family, with the right table, lighting over it and storage nearby.",
+   "includes": [
+    "Table size and seating plan",
+    "Pendant and ceiling lighting",
+    "Crockery and bar storage",
+    "Wall treatment and decor"
+   ],
+   "materials": "Solid wood or engineered tables, upholstered chairs, veneer panels, decorative lights.",
+   "idealFor": "Open-plan homes and separate dining rooms.",
+   "url": "services/home-interior/dining-room-interior/"
+  },
+  {
+   "slug": "bed-room-interior",
+   "name": "Bed Room Interior",
+   "icon": "bed",
+   "images": [
+    "bedroom-soft",
+    "bedroom-dark",
+    "bedroom-classic",
+    "bedroom-blue"
+   ],
+   "intro": "Bedrooms designed for rest: a good bed wall, enough storage, reading light and a calm palette.",
+   "includes": [
+    "Bed and headboard design",
+    "Wardrobe and dresser",
+    "Study or work corner",
+    "Layered lighting and curtains"
+   ],
+   "materials": "Upholstered panels, veneer, laminate, fabric, blackout curtains.",
+   "idealFor": "Master bedrooms, kids' rooms, guest rooms and parents' rooms.",
+   "url": "services/home-interior/bed-room-interior/"
+  },
+  {
+   "slug": "indoor-space-planning",
+   "name": "Indoor Space Planning",
+   "icon": "plan",
+   "images": [
+    "plans",
+    "stair-living",
+    "staircase-light",
+    "study-green"
+   ],
+   "intro": "Space planning that makes every room work before a single panel is cut: movement, light, storage and furniture size.",
+   "includes": [
+    "Measured site survey",
+    "Zoning and furniture layouts",
+    "2D drawings and 3D views",
+    "Storage planning"
+   ],
+   "materials": "Planning service delivered as drawings, 3D views and a material list.",
+   "idealFor": "New apartments, renovations and homes where rooms feel cramped.",
+   "url": "services/home-interior/indoor-space-planning/"
+  },
+  {
+   "slug": "home-painting-services",
+   "name": "Home Painting Services",
+   "icon": "paint",
+   "images": [
+    "paint-roller",
+    "living-navy",
+    "bedroom-blue",
+    "study-green"
+   ],
+   "intro": "Interior and exterior painting with proper surface preparation, neat masking and clean handover.",
+   "includes": [
+    "Colour consultation",
+    "Putty, primer and finish coats",
+    "Textures and accent walls",
+    "Furniture covering and cleanup"
+   ],
+   "materials": "Emulsions, textures, enamel and wood polish from established brands.",
+   "idealFor": "Move-in painting, repainting and single-room refreshes.",
+   "url": "services/home-interior/home-painting-services/"
+  }
+ ],
+ "office-interior": [
+  {
+   "slug": "glazing-cladding",
+   "name": "Glazing Cladding",
+   "icon": "glass",
+   "images": [
+    "glass-facade",
+    "glass-towers",
+    "conference-glazing",
+    "exterior-clad"
+   ],
+   "intro": "Glass and cladding systems that bring in daylight and give the office a finished, durable face.",
+   "includes": [
+    "Structural and semi-unitised glazing",
+    "ACP, HPL and stone cladding",
+    "Glass partitions and shopfronts",
+    "Sealing and weather-proofing"
+   ],
+   "materials": "Toughened and laminated glass, aluminium sections, ACP, HPL panels.",
+   "idealFor": "Startups, corporate offices, co-working operators and professional firms.",
+   "url": "services/office-interior/glazing-cladding/"
+  },
+  {
+   "slug": "false-ceiling",
+   "name": "False Ceiling",
+   "icon": "ceiling",
+   "images": [
+    "living-ceiling",
+    "office-corridor",
+    "restaurant-loft",
+    "office-hvac"
+   ],
+   "intro": "False ceilings that hide services, improve acoustics and carry the lighting plan of the office.",
+   "includes": [
+    "Gypsum, grid and baffle ceilings",
+    "Coordination with HVAC and sprinklers",
+    "Cove and linear light details",
+    "Access panels for maintenance"
+   ],
+   "materials": "Gypsum board, mineral fibre tiles, metal baffles, acoustic panels.",
+   "idealFor": "Startups, corporate offices, co-working operators and professional firms.",
+   "url": "services/office-interior/false-ceiling/"
+  },
+  {
+   "slug": "flooring-designs",
+   "name": "Flooring Designs",
+   "icon": "floor",
+   "images": [
+    "hallway-floor",
+    "office-green",
+    "chair-floor",
+    "stair-living"
+   ],
+   "intro": "Flooring chosen for footfall, maintenance and look, laid level and finished cleanly across the office.",
+   "includes": [
+    "Vinyl, carpet tile and laminate",
+    "Vitrified tile and stone",
+    "Engineered wood",
+    "Raised access floor coordination"
+   ],
+   "materials": "Vinyl, carpet tiles, engineered wood, vitrified tiles, natural stone.",
+   "idealFor": "Startups, corporate offices, co-working operators and professional firms.",
+   "url": "services/office-interior/flooring-designs/"
+  },
+  {
+   "slug": "cctv",
+   "name": "CCTV",
+   "icon": "camera",
+   "images": [
+    "cctv",
+    "server-rack",
+    "office-corridor",
+    "patch-panel"
+   ],
+   "intro": "CCTV coverage planned room by room so the office has clear views of entries, exits and key areas.",
+   "includes": [
+    "Site survey and camera layout",
+    "IP and analog camera options",
+    "NVR, storage and remote viewing",
+    "Neat concealed cabling"
+   ],
+   "materials": "IP cameras, NVR, PoE switches, CAT6 cabling.",
+   "idealFor": "Startups, corporate offices, co-working operators and professional firms.",
+   "url": "services/office-interior/cctv/"
+  },
+  {
+   "slug": "access-control-system",
+   "name": "Access Control System",
+   "icon": "key",
+   "images": [
+    "smart-lock",
+    "glass-corridor",
+    "office-glass",
+    "exterior-door"
+   ],
+   "intro": "Access control that lets the right people into the right areas of the office, with records you can check.",
+   "includes": [
+    "Card, PIN and biometric readers",
+    "Door locks and exit switches",
+    "Attendance integration",
+    "Visitor management options"
+   ],
+   "materials": "Biometric readers, RFID cards, magnetic and electric locks, controllers.",
+   "idealFor": "Startups, corporate offices, co-working operators and professional firms.",
+   "url": "services/office-interior/access-control-system/"
+  },
+  {
+   "slug": "havc-works",
+   "name": "HAVC Works",
+   "icon": "fan",
+   "images": [
+    "office-hvac",
+    "office-services",
+    "open-office",
+    "conference-city"
+   ],
+   "intro": "Heating, ventilation and air-conditioning planned with the ceiling and layout, so the office stays comfortable and quiet.",
+   "includes": [
+    "Heat load calculation",
+    "Cassette, ducted and VRF systems",
+    "Fresh-air and exhaust",
+    "Ceiling and grille coordination"
+   ],
+   "materials": "Split, cassette, ducted and VRF units, insulated ducting, diffusers.",
+   "idealFor": "Startups, corporate offices, co-working operators and professional firms.",
+   "url": "services/office-interior/havc-works/"
+  },
+  {
+   "slug": "door-system",
+   "name": "Door System",
+   "icon": "door",
+   "images": [
+    "exterior-door",
+    "glass-corridor",
+    "wardrobe-wood",
+    "carpentry"
+   ],
+   "intro": "Doors that suit each opening in the office: glass, timber, fire-rated or automatic.",
+   "includes": [
+    "Flush, veneer and laminate doors",
+    "Frameless glass doors",
+    "Automatic sliding doors",
+    "Fire-rated doors and hardware"
+   ],
+   "materials": "Engineered wood, toughened glass, aluminium frames, branded hardware.",
+   "idealFor": "Startups, corporate offices, co-working operators and professional firms.",
+   "url": "services/office-interior/door-system/"
+  },
+  {
+   "slug": "cabin-and-partitions",
+   "name": "Cabin And Partitions",
+   "icon": "partition",
+   "images": [
+    "office-glass",
+    "glass-corridor",
+    "office-corridor",
+    "conference-glazing"
+   ],
+   "intro": "Cabins and partitions that divide the office without blocking light, with the privacy each team needs.",
+   "includes": [
+    "Full-height glass partitions",
+    "Gypsum and board partitions",
+    "Acoustic partitions",
+    "Manager cabins and meeting rooms"
+   ],
+   "materials": "Aluminium framing, toughened glass, gypsum, acoustic boards, frosted films.",
+   "idealFor": "Startups, corporate offices, co-working operators and professional firms.",
+   "url": "services/office-interior/cabin-and-partitions/"
+  },
+  {
+   "slug": "wall-designs",
+   "name": "Wall Designs",
+   "icon": "wall",
+   "images": [
+    "living-modern",
+    "wall-art",
+    "living-gallery",
+    "boardroom"
+   ],
+   "intro": "Feature walls that carry your brand or mood: panelling, texture, graphics and display walls for the office.",
+   "includes": [
+    "Reception and feature walls",
+    "Fluted, veneer and fabric panels",
+    "Brand graphics and murals",
+    "Acoustic wall panels"
+   ],
+   "materials": "Veneer, fluted MDF, fabric panels, textured paint, printed graphics.",
+   "idealFor": "Startups, corporate offices, co-working operators and professional firms.",
+   "url": "services/office-interior/wall-designs/"
+  },
+  {
+   "slug": "fire-and-safety",
+   "name": "Fire and Safety",
+   "icon": "fire",
+   "images": [
+    "office-services",
+    "site-work",
+    "electrician-2",
+    "office-corridor"
+   ],
+   "intro": "Fire detection and safety measures for the office, coordinated with the ceiling and electrical design and installed by trained teams.",
+   "includes": [
+    "Smoke and heat detection",
+    "Sprinkler coordination",
+    "Extinguishers and signage",
+    "Emergency lighting"
+   ],
+   "materials": "Detectors, panels, sprinklers, extinguishers, photoluminescent signage.",
+   "idealFor": "Startups, corporate offices, co-working operators and professional firms.",
+   "url": "services/office-interior/fire-and-safety/"
+  },
+  {
+   "slug": "lights-works",
+   "name": "Lights Works",
+   "icon": "bulb",
+   "images": [
+    "pendant-black",
+    "meeting-pendants",
+    "restaurant",
+    "living-evening"
+   ],
+   "intro": "Lighting design for the office: enough light to work, warm light to relax, and accent light where the design needs it.",
+   "includes": [
+    "Lighting layout and lux planning",
+    "Panel, linear and track lights",
+    "Decorative pendants",
+    "Smart controls and dimming"
+   ],
+   "materials": "LED panels, linear profiles, track lights, decorative fixtures.",
+   "idealFor": "Startups, corporate offices, co-working operators and professional firms.",
+   "url": "services/office-interior/lights-works/"
+  },
+  {
+   "slug": "network-control",
+   "name": "Network Control",
+   "icon": "network",
+   "images": [
+    "patch-panel",
+    "server-rack",
+    "office-services",
+    "coworking"
+   ],
+   "intro": "Structured cabling and network setup so the office has reliable wired and wireless connectivity.",
+   "includes": [
+    "Structured cabling",
+    "Rack and patch panel setup",
+    "Wi-Fi coverage planning",
+    "Labelling and testing"
+   ],
+   "materials": "CAT6 and fibre cabling, racks, patch panels, switches, access points.",
+   "idealFor": "Startups, corporate offices, co-working operators and professional firms.",
+   "url": "services/office-interior/network-control/"
+  },
+  {
+   "slug": "video-conferencing-works",
+   "name": "Video Conferencing Works",
+   "icon": "video",
+   "images": [
+    "boardroom",
+    "meeting-board",
+    "laptop-desk",
+    "auditorium"
+   ],
+   "intro": "Meeting rooms set up for clear video calls in the office: camera, sound, display and lighting together.",
+   "includes": [
+    "Room acoustics and lighting",
+    "Displays and cameras",
+    "Microphones and speakers",
+    "Cable management and table boxes"
+   ],
+   "materials": "Conference cameras, displays, ceiling mics, speakers, table connectivity boxes.",
+   "idealFor": "Startups, corporate offices, co-working operators and professional firms.",
+   "url": "services/office-interior/video-conferencing-works/"
+  }
+ ],
+ "commercial-interior": [
+  {
+   "slug": "glazing-cladding",
+   "name": "Glazing Cladding",
+   "icon": "glass",
+   "images": [
+    "glass-facade",
+    "glass-towers",
+    "conference-glazing",
+    "exterior-clad"
+   ],
+   "intro": "Glass and cladding systems that bring in daylight and give the commercial space a finished, durable face.",
+   "includes": [
+    "Structural and semi-unitised glazing",
+    "ACP, HPL and stone cladding",
+    "Glass partitions and shopfronts",
+    "Sealing and weather-proofing"
+   ],
+   "materials": "Toughened and laminated glass, aluminium sections, ACP, HPL panels.",
+   "idealFor": "Shops, showrooms, restaurants, cafes, salons, clinics and hospitality spaces.",
+   "url": "services/commercial-interior/glazing-cladding/"
+  },
+  {
+   "slug": "false-ceiling",
+   "name": "False Ceiling",
+   "icon": "ceiling",
+   "images": [
+    "living-ceiling",
+    "office-corridor",
+    "restaurant-loft",
+    "office-hvac"
+   ],
+   "intro": "False ceilings that hide services, improve acoustics and carry the lighting plan of the commercial space.",
+   "includes": [
+    "Gypsum, grid and baffle ceilings",
+    "Coordination with HVAC and sprinklers",
+    "Cove and linear light details",
+    "Access panels for maintenance"
+   ],
+   "materials": "Gypsum board, mineral fibre tiles, metal baffles, acoustic panels.",
+   "idealFor": "Shops, showrooms, restaurants, cafes, salons, clinics and hospitality spaces.",
+   "url": "services/commercial-interior/false-ceiling/"
+  },
+  {
+   "slug": "flooring-designs",
+   "name": "Flooring Designs",
+   "icon": "floor",
+   "images": [
+    "hallway-floor",
+    "office-green",
+    "chair-floor",
+    "stair-living"
+   ],
+   "intro": "Flooring chosen for footfall, maintenance and look, laid level and finished cleanly across the commercial space.",
+   "includes": [
+    "Vinyl, carpet tile and laminate",
+    "Vitrified tile and stone",
+    "Engineered wood",
+    "Raised access floor coordination"
+   ],
+   "materials": "Vinyl, carpet tiles, engineered wood, vitrified tiles, natural stone.",
+   "idealFor": "Shops, showrooms, restaurants, cafes, salons, clinics and hospitality spaces.",
+   "url": "services/commercial-interior/flooring-designs/"
+  },
+  {
+   "slug": "cctv",
+   "name": "CCTV",
+   "icon": "camera",
+   "images": [
+    "cctv",
+    "server-rack",
+    "office-corridor",
+    "patch-panel"
+   ],
+   "intro": "CCTV coverage planned room by room so the commercial space has clear views of entries, exits and key areas.",
+   "includes": [
+    "Site survey and camera layout",
+    "IP and analog camera options",
+    "NVR, storage and remote viewing",
+    "Neat concealed cabling"
+   ],
+   "materials": "IP cameras, NVR, PoE switches, CAT6 cabling.",
+   "idealFor": "Shops, showrooms, restaurants, cafes, salons, clinics and hospitality spaces.",
+   "url": "services/commercial-interior/cctv/"
+  },
+  {
+   "slug": "access-control-system",
+   "name": "Access Control System",
+   "icon": "key",
+   "images": [
+    "smart-lock",
+    "glass-corridor",
+    "office-glass",
+    "exterior-door"
+   ],
+   "intro": "Access control that lets the right people into the right areas of the commercial space, with records you can check.",
+   "includes": [
+    "Card, PIN and biometric readers",
+    "Door locks and exit switches",
+    "Attendance integration",
+    "Visitor management options"
+   ],
+   "materials": "Biometric readers, RFID cards, magnetic and electric locks, controllers.",
+   "idealFor": "Shops, showrooms, restaurants, cafes, salons, clinics and hospitality spaces.",
+   "url": "services/commercial-interior/access-control-system/"
+  },
+  {
+   "slug": "havc-works",
+   "name": "HAVC Works",
+   "icon": "fan",
+   "images": [
+    "office-hvac",
+    "office-services",
+    "open-office",
+    "conference-city"
+   ],
+   "intro": "Heating, ventilation and air-conditioning planned with the ceiling and layout, so the commercial space stays comfortable and quiet.",
+   "includes": [
+    "Heat load calculation",
+    "Cassette, ducted and VRF systems",
+    "Fresh-air and exhaust",
+    "Ceiling and grille coordination"
+   ],
+   "materials": "Split, cassette, ducted and VRF units, insulated ducting, diffusers.",
+   "idealFor": "Shops, showrooms, restaurants, cafes, salons, clinics and hospitality spaces.",
+   "url": "services/commercial-interior/havc-works/"
+  },
+  {
+   "slug": "door-system",
+   "name": "Door System",
+   "icon": "door",
+   "images": [
+    "exterior-door",
+    "glass-corridor",
+    "wardrobe-wood",
+    "carpentry"
+   ],
+   "intro": "Doors that suit each opening in the commercial space: glass, timber, fire-rated or automatic.",
+   "includes": [
+    "Flush, veneer and laminate doors",
+    "Frameless glass doors",
+    "Automatic sliding doors",
+    "Fire-rated doors and hardware"
+   ],
+   "materials": "Engineered wood, toughened glass, aluminium frames, branded hardware.",
+   "idealFor": "Shops, showrooms, restaurants, cafes, salons, clinics and hospitality spaces.",
+   "url": "services/commercial-interior/door-system/"
+  },
+  {
+   "slug": "cabin-and-partitions",
+   "name": "Cabin And Partitions",
+   "icon": "partition",
+   "images": [
+    "office-glass",
+    "glass-corridor",
+    "office-corridor",
+    "conference-glazing"
+   ],
+   "intro": "Cabins and partitions that divide the commercial space without blocking light, with the privacy each team needs.",
+   "includes": [
+    "Full-height glass partitions",
+    "Gypsum and board partitions",
+    "Acoustic partitions",
+    "Manager cabins and meeting rooms"
+   ],
+   "materials": "Aluminium framing, toughened glass, gypsum, acoustic boards, frosted films.",
+   "idealFor": "Shops, showrooms, restaurants, cafes, salons, clinics and hospitality spaces.",
+   "url": "services/commercial-interior/cabin-and-partitions/"
+  },
+  {
+   "slug": "wall-designs",
+   "name": "Wall Designs",
+   "icon": "wall",
+   "images": [
+    "living-modern",
+    "wall-art",
+    "living-gallery",
+    "boardroom"
+   ],
+   "intro": "Feature walls that carry your brand or mood: panelling, texture, graphics and display walls for the commercial space.",
+   "includes": [
+    "Reception and feature walls",
+    "Fluted, veneer and fabric panels",
+    "Brand graphics and murals",
+    "Acoustic wall panels"
+   ],
+   "materials": "Veneer, fluted MDF, fabric panels, textured paint, printed graphics.",
+   "idealFor": "Shops, showrooms, restaurants, cafes, salons, clinics and hospitality spaces.",
+   "url": "services/commercial-interior/wall-designs/"
+  },
+  {
+   "slug": "fire-and-safety",
+   "name": "Fire and Safety",
+   "icon": "fire",
+   "images": [
+    "office-services",
+    "site-work",
+    "electrician-2",
+    "office-corridor"
+   ],
+   "intro": "Fire detection and safety measures for the commercial space, coordinated with the ceiling and electrical design and installed by trained teams.",
+   "includes": [
+    "Smoke and heat detection",
+    "Sprinkler coordination",
+    "Extinguishers and signage",
+    "Emergency lighting"
+   ],
+   "materials": "Detectors, panels, sprinklers, extinguishers, photoluminescent signage.",
+   "idealFor": "Shops, showrooms, restaurants, cafes, salons, clinics and hospitality spaces.",
+   "url": "services/commercial-interior/fire-and-safety/"
+  },
+  {
+   "slug": "lights-works",
+   "name": "Lights Works",
+   "icon": "bulb",
+   "images": [
+    "pendant-black",
+    "meeting-pendants",
+    "restaurant",
+    "living-evening"
+   ],
+   "intro": "Lighting design for the commercial space: enough light to work, warm light to relax, and accent light where the design needs it.",
+   "includes": [
+    "Lighting layout and lux planning",
+    "Panel, linear and track lights",
+    "Decorative pendants",
+    "Smart controls and dimming"
+   ],
+   "materials": "LED panels, linear profiles, track lights, decorative fixtures.",
+   "idealFor": "Shops, showrooms, restaurants, cafes, salons, clinics and hospitality spaces.",
+   "url": "services/commercial-interior/lights-works/"
+  },
+  {
+   "slug": "network-control",
+   "name": "Network Control",
+   "icon": "network",
+   "images": [
+    "patch-panel",
+    "server-rack",
+    "office-services",
+    "coworking"
+   ],
+   "intro": "Structured cabling and network setup so the commercial space has reliable wired and wireless connectivity.",
+   "includes": [
+    "Structured cabling",
+    "Rack and patch panel setup",
+    "Wi-Fi coverage planning",
+    "Labelling and testing"
+   ],
+   "materials": "CAT6 and fibre cabling, racks, patch panels, switches, access points.",
+   "idealFor": "Shops, showrooms, restaurants, cafes, salons, clinics and hospitality spaces.",
+   "url": "services/commercial-interior/network-control/"
+  },
+  {
+   "slug": "video-conferencing-works",
+   "name": "Video Conferencing Works",
+   "icon": "video",
+   "images": [
+    "boardroom",
+    "meeting-board",
+    "laptop-desk",
+    "auditorium"
+   ],
+   "intro": "Meeting rooms set up for clear video calls in the commercial space: camera, sound, display and lighting together.",
+   "includes": [
+    "Room acoustics and lighting",
+    "Displays and cameras",
+    "Microphones and speakers",
+    "Cable management and table boxes"
+   ],
+   "materials": "Conference cameras, displays, ceiling mics, speakers, table connectivity boxes.",
+   "idealFor": "Shops, showrooms, restaurants, cafes, salons, clinics and hospitality spaces.",
+   "url": "services/commercial-interior/video-conferencing-works/"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+/* Loaded inside the site only while editing from the admin dashboard */
+html.tl .site{opacity:1!important}
+[data-section]{position:relative;outline:1px dashed transparent;outline-offset:-1px;transition:outline-color .2s}
+[data-section]:hover{outline-color:rgba(201,164,106,.9)}
+[data-section].ed-hidden{opacity:.35;filter:grayscale(1)}
+[data-section].ed-hidden::after{content:"Hidden from visitors";position:absolute;inset:auto 0 0 0;z-index:40;text-align:center;font:600 12px/2.4 Jost,system-ui,sans-serif;background:#b3261e;color:#fff;letter-spacing:.1em;text-transform:uppercase}
+.ed-bar{position:absolute;top:6px;left:6px;z-index:55;display:none;gap:4px;align-items:center;background:#1C2321;color:#fff;border-radius:6px;padding:4px 6px;font:500 12px/1 Jost,system-ui,sans-serif;box-shadow:0 8px 20px -8px rgba(0,0,0,.6)}
+[data-section]:hover>.ed-bar,.ed-bar:focus-within{display:flex}
+.ed-bar button{all:unset;cursor:pointer;padding:5px 7px;border-radius:4px;background:#2d3835;color:#fff}
+.ed-bar button:hover{background:#C9A46A;color:#1C2321}
+.ed-bar button[disabled]{opacity:.35;cursor:not-allowed}
+.ed-bar span{padding:0 4px;opacity:.85}
+[data-edit]{cursor:text;border-radius:2px;transition:box-shadow .15s}
+[data-edit]:hover{box-shadow:0 0 0 2px rgba(201,164,106,.85)}
+[data-edit][contenteditable]{box-shadow:0 0 0 2px #C9A46A;background:rgba(201,164,106,.08);outline:none}
+picture[data-img]{cursor:pointer}
+picture[data-img]:hover::after{background:rgba(31,48,43,.35);content:"Replace photo";display:grid;place-items:center;color:#fff;font:600 13px Jost,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.reveal{opacity:1!important;transform:none!important}
+.hdr{position:sticky!important}
+.dock,.fabs{display:none!important}body{padding-bottom:0!important}

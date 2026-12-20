@@ -1,0 +1,4 @@
+# Never publish the customer spreadsheet (contains passwords and contact data)
+owner-private/
+*.xlsx
+.DS_Store

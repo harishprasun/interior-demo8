@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://images.unsplash.com https://raw.githubusercontent.com; media-src 'self' blob: https://raw.githubusercontent.com; frame-src 'self'; connect-src 'self' https://api.github.com https://*.workers.dev; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-ancestors 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Website Editor</title>
+<link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="admin.css">
+<script src="../assets/js/site-config.js"></script>
+</head>
+<body>
+<!-- ================= LOGIN ================= -->
+<section class="login" id="login">
+  <form class="login__card" id="loginForm" autocomplete="on">
+    <div class="login__mark" aria-hidden="true"><i></i><i></i></div>
+    <h1>Website editor</h1>
+    <p class="muted">Sign in to edit and publish your website.</p>
+    <label>Website ID<input name="slug" id="lgSlug" required pattern="[a-z0-9][a-z0-9-]{1,46}[a-z0-9]" autocomplete="username" spellcheck="false" placeholder="e.g. aakar-demo"></label>
+    <label>Password<input name="password" type="password" required autocomplete="current-password" minlength="6"></label>
+    <p class="err" id="loginErr" role="alert" hidden></p>
+    <button class="abtn abtn--primary" type="submit">Sign in</button>
+    <p class="tiny muted">Your website ID is in the demo link we shared: …/?c=<b>your-id</b></p>
+  </form>
+</section>
+
+<!-- ================= EDITOR ================= -->
+<div class="app" id="app" hidden>
+  <header class="bar">
+    <div class="bar__l"><span class="bar__logo" aria-hidden="true"><i></i><i></i></span><strong id="bizName">Editor</strong>
+      <select id="pageSel" aria-label="Page to edit"></select></div>
+    <div class="bar__c" role="group" aria-label="Preview size">
+      <button class="dev is-on" data-dev="mobile" title="Mobile 390px">Mobile</button>
+      <button class="dev" data-dev="tablet" title="Tablet 820px">Tablet</button>
+      <button class="dev" data-dev="desktop" title="Laptop / desktop">Desktop</button>
+    </div>
+    <div class="bar__r">
+      <span class="status" id="status">All changes saved as draft</span>
+      <a class="abtn" id="viewLive" target="_blank" rel="noopener">View live</a>
+      <button class="abtn abtn--primary" id="publishBtn">Publish</button>
+      <button class="abtn abtn--ghost" id="logoutBtn" title="Sign out">Sign out</button>
+    </div>
+  </header>
+  <aside class="side">
+    <nav class="tabs" role="tablist">
+      <button role="tab" class="tab is-on" data-tab="sections">Sections</button>
+      <button role="tab" class="tab" data-tab="business">Business</button>
+      <button role="tab" class="tab" data-tab="theme">Theme</button>
+      <button role="tab" class="tab" data-tab="media">Media</button>
+      <button role="tab" class="tab" data-tab="more">More</button>
+    </nav>
+    <div class="panel is-on" data-panel="sections">
+      <p class="hint">Click any text on the page to edit it. Click a photo to replace it. Use the eye to show or hide a section. Each section keeps its last 3 changes for undo and redo.</p>
+      <ul class="seclist" id="secList"></ul>
+    </div>
+    <div class="panel" data-panel="business">
+      <form id="bizForm" class="form">
+        <label>Business name<input name="businessName" maxlength="60"></label>
+        <label>Tagline<input name="tagline" maxlength="120"></label>
+        <label>Short tag under logo<input name="shortTag" maxlength="40"></label>
+        <label>Phone<input name="phone" maxlength="20" inputmode="tel"></label>
+        <label>WhatsApp number (with country code)<input name="whatsapp" maxlength="15" inputmode="numeric" placeholder="919876543210"></label>
+        <label>Email<input name="email" type="email" maxlength="80"></label>
+        <label>Address<textarea name="address" rows="2" maxlength="200"></textarea></label>
+        <div class="row2"><label>City<input name="city" maxlength="40"></label><label>State<input name="state" maxlength="40"></label></div>
+        <label>Opening hours<input name="hours" maxlength="60"></label>
+        <label>Areas served (comma separated)<input name="areasServed" maxlength="300"></label>
+        <label>Google Maps search text<input name="mapQuery" maxlength="150"></label>
+        <label>Google Maps link (optional)<input name="mapsUrl" type="url" maxlength="300"></label>
+        <label>WhatsApp greeting message<input name="whatsappMessage" maxlength="200"></label>
+        <fieldset><legend>Social pages</legend>
+          <label>Facebook<input name="facebook" type="url" placeholder="https://facebook.com/…"></label>
+          <label>Instagram<input name="instagram" type="url" placeholder="https://instagram.com/…"></label>
+          <label>YouTube<input name="youtube" type="url" placeholder="https://youtube.com/@…"></label>
+          <label>Pinterest<input name="pinterest" type="url" placeholder="https://pinterest.com/…"></label>
+        </fieldset>
+        <p class="err" id="bizErr" hidden></p>
+        <div class="row2"><button class="abtn abtn--primary" type="submit">Apply changes</button>
+        <span class="undo"><button type="button" class="abtn" data-undo="business">Undo</button><button type="button" class="abtn" data-redo="business">Redo</button></span></div>
+      </form>
+    </div>
+    <div class="panel" data-panel="theme">
+      <h3>Colour theme</h3><div class="presets" id="presets"></div>
+      <h3>Fine-tune colours</h3>
+      <div class="colors" id="colors"></div>
+      <h3>Fonts</h3>
+      <label>Headings<select id="fontDisplay"></select></label>
+      <label>Body text<select id="fontBody"></select></label>
+      <div class="undo"><button type="button" class="abtn" data-undo="theme">Undo</button><button type="button" class="abtn" data-redo="theme">Redo</button></div>
+    </div>
+    <div class="panel" data-panel="media">
+      <h3>Storage</h3>
+      <div class="quota" id="quota"></div>
+      <h3>Hero video (optional)</h3>
+      <p class="hint">A silent 6 to 10 second loop that replaces the home page photo. Upload a separate file for each screen size.</p>
+      <div id="videoSlots"></div>
+      <h3>YouTube videos</h3>
+      <label>Signature showreel (YouTube link)<input id="ytReel" placeholder="https://www.youtube.com/watch?v=…"></label>
+      <label>Video testimonial (YouTube link)<input id="ytTesti" placeholder="https://youtu.be/…"></label>
+      <button class="abtn" id="ytSave">Apply videos</button>
+      <h3>Uploaded files</h3>
+      <ul class="medialist" id="mediaList"></ul>
+    </div>
+    <div class="panel" data-panel="more">
+      <h3>Draft</h3>
+      <p class="hint">Changes are saved in this browser as a draft until you press Publish.</p>
+      <button class="abtn" id="exportBtn">Download backup</button>
+      <label class="abtn abtn--file">Restore backup<input type="file" id="importFile" accept="application/json" hidden></label>
+      <button class="abtn abtn--danger" id="discardBtn">Discard draft</button>
+      <h3>Publishing</h3>
+      <p class="hint" id="pubInfo"></p>
+      <button class="abtn" id="forgetToken">Forget saved publishing key</button>
+      <h3>Image size guide</h3>
+      <table class="guide"><tr><th>Device</th><th>Size (px)</th><th>Shape</th></tr>
+        <tr><td>Mobile</td><td>720 × 900</td><td>4:5 portrait</td></tr>
+        <tr><td>Tablet</td><td>1024 × 768</td><td>4:3</td></tr>
+        <tr><td>Laptop / desktop</td><td>1600 × 900</td><td>16:9 wide</td></tr></table>
+    </div>
+  </aside>
+  <main class="stage" id="stage"><div class="frame" id="frameWrap" data-dev="mobile"><iframe id="site" title="Website preview"></iframe></div></main>
+</div>
+
+<!-- ================= IMAGE DIALOG ================= -->
+<dialog class="dlg" id="imgDlg">
+  <form method="dialog" class="dlg__in">
+    <header><h2>Replace photo</h2><button class="x" value="cancel" aria-label="Close">×</button></header>
+    <p class="hint">Each screen gets its own crop so photos look right everywhere. Upload one photo and let us crop all three, or upload each size yourself.</p>
+    <label class="abtn abtn--file">Use one photo for all sizes<input type="file" id="oneFile" accept="image/jpeg,image/png,image/webp" hidden></label>
+    <div class="slots" id="slots"></div>
+    <label>Description of the photo (for accessibility and Google)<input id="imgAlt" maxlength="200"></label>
+    <footer><button class="abtn" value="cancel">Cancel</button><button class="abtn" id="imgReset" value="reset">Restore original</button><button class="abtn abtn--primary" id="imgApply" value="apply">Use these photos</button></footer>
+  </form>
+</dialog>
+
+<!-- ================= PUBLISH DIALOG ================= -->
+<dialog class="dlg" id="pubDlg">
+  <form method="dialog" class="dlg__in">
+    <header><h2>Publish to live website</h2><button class="x" value="cancel" aria-label="Close">×</button></header>
+    <div id="pubBody"></div>
+    <label id="tokenWrap">Publishing key<input id="token" type="password" autocomplete="off" spellcheck="false"></label>
+    <label class="check" id="rememberWrap"><input type="checkbox" id="remember"> Remember on this device</label>
+    <p class="err" id="pubErr" hidden></p>
+    <div class="progress" id="pubProg" hidden><span></span></div>
+    <footer><button class="abtn" value="cancel">Cancel</button><button class="abtn abtn--primary" id="pubGo" value="go">Publish now</button></footer>
+  </form>
+</dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="admin.js"></script>
+</body>
+</html>

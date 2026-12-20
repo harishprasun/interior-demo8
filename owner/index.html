@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self' https://api.github.com; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Owner tools – customer setup</title>
+<link rel="stylesheet" href="../admin/admin.css">
+<style>body{background:var(--bg)}.wrap{max-width:1100px;margin:0 auto;padding:2rem 1.25rem}.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.5rem;margin-bottom:1.25rem}
+table{width:100%;border-collapse:collapse;font-size:.85rem}td,th{border-bottom:1px solid var(--line);padding:.45rem;text-align:left;vertical-align:top}th{background:#f6f2ec}
+.ok{color:var(--ok)}.bad{color:var(--danger)}.drop{border:2px dashed var(--line);border-radius:12px;padding:2rem;text-align:center;cursor:pointer}.drop.is-over{border-color:var(--brass);background:#fbf7f0}
+.btns{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}code{background:#f3efe8;padding:.1rem .35rem;border-radius:4px}</style>
+<script src="../assets/js/site-config.js"></script>
+</head>
+<body><div class="wrap">
+<h1>Owner tools</h1>
+<p class="muted">Turn your customer Excel sheet into website settings. Everything happens in this browser; the Excel file and passwords are never uploaded.</p>
+<div class="card">
+  <h3>1. Choose the Excel file</h3>
+  <label class="drop" id="drop">Drop <b>tenants.xlsx</b> here or click to choose<input type="file" id="file" accept=".xlsx" hidden></label>
+  <p class="err" id="err" hidden></p>
+</div>
+<div class="card" id="result" hidden>
+  <h3>2. Check the customers</h3>
+  <div style="overflow:auto"><table id="tbl"></table></div>
+  <h3>3. Save or publish</h3>
+  <p class="hint">Download the files and copy them into <code>data/tenants/</code> of your repository, or publish them straight to GitHub with your own token (needs “Contents: read and write” on the repository).</p>
+  <div class="btns"><button class="abtn abtn--primary" id="dl">Download customer files (.zip)</button></div>
+  <div class="row2" style="margin-top:1rem"><label>Repository (owner/name)<input id="repo"></label><label>Branch<input id="branch" value="main"></label></div>
+  <label>Your GitHub token<input id="tok" type="password" autocomplete="off"></label>
+  <div class="btns"><button class="abtn" id="pub">Publish to GitHub</button></div>
+  <p id="pubMsg" class="hint"></p>
+  <h3>Demo links</h3><ul id="links"></ul>
+</div>
+</div>
+<script src="owner.js"></script>
+</body></html>

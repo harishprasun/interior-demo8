@@ -1,0 +1,77 @@
+{
+ "slug": "vastu-living-chn",
+ "business": {
+  "businessName": "Vastu Living Interiors",
+  "tagline": "Warm homes, thoughtfully made.",
+  "shortTag": "Home Interiors",
+  "phone": "+91 00000 00002",
+  "whatsapp": "910000000002",
+  "email": "studio@example.com",
+  "address": "Add address, Velachery, Chennai 600042",
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "hours": "Mon – Sun, 10 AM – 8 PM",
+  "areasServed": [
+   "Velachery",
+   "Adyar",
+   "OMR",
+   "Tambaram",
+   "Porur"
+  ],
+  "mapQuery": "Velachery, Chennai",
+  "mapsUrl": "",
+  "social": {
+   "facebook": "",
+   "instagram": "",
+   "youtube": "",
+   "pinterest": ""
+  }
+ },
+ "theme": {
+  "preset": "terracotta",
+  "fonts": {
+   "display": "Cormorant Garamond",
+   "body": "Manrope"
+  }
+ },
+ "menu": {
+  "visible": [
+   "home",
+   "about",
+   "home-interior/modular-kitchen-design",
+   "home-interior/wardrobes-and-loft",
+   "home-interior/living-room-interior",
+   "home-interior/bed-room-interior",
+   "projects",
+   "gallery",
+   "contact"
+  ]
+ },
+ "sections": {
+  "hidden": [
+   "home.pricing",
+   "global.topbar"
+  ]
+ },
+ "media": {
+  "showreelYoutube": ""
+ },
+ "quota": {
+  "images": 200,
+  "videos": 30,
+  "storageMB": 1024
+ },
+ "form": {
+  "endpoint": ""
+ },
+ "publish": {
+  "mode": "github",
+  "repo": "harishprasun/interior-demo8",
+  "branch": "main"
+ },
+ "admin": {
+  "salt": "ec3b6b1b8593232abb377fde43f3b452",
+  "iter": 100000,
+  "hash": "efc153a2bf081ab80ae09a1db011563e4061cb81030211f1221ef41032e11fcf"
+ }
+}

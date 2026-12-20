@@ -1,0 +1,72 @@
+{
+ "slug": "nila-spaces-cbe",
+ "business": {
+  "businessName": "Nila Spaces",
+  "tagline": "Workplaces that work.",
+  "shortTag": "Office & Commercial",
+  "phone": "+91 00000 00003",
+  "whatsapp": "910000000003",
+  "email": "projects@example.com",
+  "address": "Add address, RS Puram, Coimbatore 641002",
+  "city": "Coimbatore",
+  "state": "Tamil Nadu",
+  "hours": "Mon – Sat, 9:30 AM – 6:30 PM",
+  "areasServed": [
+   "Coimbatore",
+   "Tiruppur",
+   "Erode",
+   "Pollachi"
+  ],
+  "mapQuery": "RS Puram, Coimbatore",
+  "mapsUrl": "",
+  "social": {
+   "facebook": "",
+   "instagram": "",
+   "youtube": "",
+   "pinterest": ""
+  }
+ },
+ "theme": {
+  "preset": "midnight",
+  "fonts": {
+   "display": "Playfair Display",
+   "body": "Inter"
+  }
+ },
+ "menu": {
+  "visible": [
+   "home",
+   "about",
+   "office-interior",
+   "commercial-interior",
+   "projects",
+   "contact"
+  ]
+ },
+ "sections": {
+  "hidden": [
+   "home.testimonials"
+  ]
+ },
+ "media": {
+  "showreelYoutube": ""
+ },
+ "quota": {
+  "images": 200,
+  "videos": 30,
+  "storageMB": 1024
+ },
+ "form": {
+  "endpoint": ""
+ },
+ "publish": {
+  "mode": "github",
+  "repo": "harishprasun/interior-demo8",
+  "branch": "main"
+ },
+ "admin": {
+  "salt": "0fe5f69585114b12872310fce405eb7d",
+  "iter": 100000,
+  "hash": "3aead21805e903be989225b8ad647a01aa1f3ab6f91c74b5a826827a8698906b"
+ }
+}

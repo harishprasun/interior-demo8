@@ -1,0 +1,1944 @@
+{
+ "source": "Unsplash (https://unsplash.com/license), downloaded and stored locally",
+ "variants": {
+  "m": "720x900 (4:5) mobile",
+  "t": "1024x768 (4:3) tablet",
+  "d": "1600x900 (16:9) laptop/desktop"
+ },
+ "images": {
+  "kitchen-white": {
+   "unsplashId": "1484154218962-a197022b5858",
+   "sourceUrl": "https://images.unsplash.com/photo-1484154218962-a197022b5858",
+   "alt": "White modular kitchen with black pendant lights and breakfast counter",
+   "tags": [
+    "kitchen"
+   ],
+   "files": {
+    "m": "assets/images/photos/kitchen-white-m.webp",
+    "t": "assets/images/photos/kitchen-white-t.webp",
+    "d": "assets/images/photos/kitchen-white-d.webp"
+   }
+  },
+  "living-tv-wall": {
+   "unsplashId": "1493809842364-78817add7ffb",
+   "sourceUrl": "https://images.unsplash.com/photo-1493809842364-78817add7ffb",
+   "alt": "Bright living room with a low white TV unit and blue sofa",
+   "tags": [
+    "living",
+    "tv"
+   ],
+   "files": {
+    "m": "assets/images/photos/living-tv-wall-m.webp",
+    "t": "assets/images/photos/living-tv-wall-t.webp",
+    "d": "assets/images/photos/living-tv-wall-d.webp"
+   }
+  },
+  "office-desk": {
+   "unsplashId": "1497215842964-222b430dc094",
+   "sourceUrl": "https://images.unsplash.com/photo-1497215842964-222b430dc094",
+   "alt": "Minimal workstation with a view over the city",
+   "tags": [
+    "office"
+   ],
+   "files": {
+    "m": "assets/images/photos/office-desk-m.webp",
+    "t": "assets/images/photos/office-desk-t.webp",
+    "d": "assets/images/photos/office-desk-d.webp"
+   }
+  },
+  "office-corridor": {
+   "unsplashId": "1497366216548-37526070297c",
+   "sourceUrl": "https://images.unsplash.com/photo-1497366216548-37526070297c",
+   "alt": "Office corridor with glass partitions and linear ceiling lights",
+   "tags": [
+    "office",
+    "partition",
+    "ceiling"
+   ],
+   "files": {
+    "m": "assets/images/photos/office-corridor-m.webp",
+    "t": "assets/images/photos/office-corridor-t.webp",
+    "d": "assets/images/photos/office-corridor-d.webp"
+   }
+  },
+  "office-glass": {
+   "unsplashId": "1497366754035-f200968a6e72",
+   "sourceUrl": "https://images.unsplash.com/photo-1497366754035-f200968a6e72",
+   "alt": "Glass-walled office cabins along a polished concrete floor",
+   "tags": [
+    "office",
+    "partition",
+    "glazing"
+   ],
+   "files": {
+    "m": "assets/images/photos/office-glass-m.webp",
+    "t": "assets/images/photos/office-glass-t.webp",
+    "d": "assets/images/photos/office-glass-d.webp"
+   }
+  },
+  "office-loft": {
+   "unsplashId": "1497366811353-6870744d04b2",
+   "sourceUrl": "https://images.unsplash.com/photo-1497366811353-6870744d04b2",
+   "alt": "Loft office with black glazing frames and an open ceiling",
+   "tags": [
+    "office",
+    "glazing"
+   ],
+   "files": {
+    "m": "assets/images/photos/office-loft-m.webp",
+    "t": "assets/images/photos/office-loft-t.webp",
+    "d": "assets/images/photos/office-loft-d.webp"
+   }
+  },
+  "staircase-light": {
+   "unsplashId": "1502005229762-cf1b2da7c5d6",
+   "sourceUrl": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6",
+   "alt": "Floating timber staircase with a slim metal railing",
+   "tags": [
+    "indoor"
+   ],
+   "files": {
+    "m": "assets/images/photos/staircase-light-m.webp",
+    "t": "assets/images/photos/staircase-light-t.webp",
+    "d": "assets/images/photos/staircase-light-d.webp"
+   }
+  },
+  "open-office": {
+   "unsplashId": "1504384308090-c894fdcc538d",
+   "sourceUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d",
+   "alt": "Open-plan office floor with rows of team desks",
+   "tags": [
+    "office",
+    "commercial"
+   ],
+   "files": {
+    "m": "assets/images/photos/open-office-m.webp",
+    "t": "assets/images/photos/open-office-t.webp",
+    "d": "assets/images/photos/open-office-d.webp"
+   }
+  },
+  "bedroom-classic": {
+   "unsplashId": "1505693416388-ac5ce068fe85",
+   "sourceUrl": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85",
+   "alt": "Classic bedroom with upholstered headboard and bench",
+   "tags": [
+    "bedroom"
+   ],
+   "files": {
+    "m": "assets/images/photos/bedroom-classic-m.webp",
+    "t": "assets/images/photos/bedroom-classic-t.webp",
+    "d": "assets/images/photos/bedroom-classic-d.webp"
+   }
+  },
+  "kitchen-island": {
+   "unsplashId": "1507089947368-19c1da9775ae",
+   "sourceUrl": "https://images.unsplash.com/photo-1507089947368-19c1da9775ae",
+   "alt": "Kitchen island with pendant lights and bar stools",
+   "tags": [
+    "kitchen"
+   ],
+   "files": {
+    "m": "assets/images/photos/kitchen-island-m.webp",
+    "t": "assets/images/photos/kitchen-island-t.webp",
+    "d": "assets/images/photos/kitchen-island-d.webp"
+   }
+  },
+  "living-minimal": {
+   "unsplashId": "1513694203232-719a280e022f",
+   "sourceUrl": "https://images.unsplash.com/photo-1513694203232-719a280e022f",
+   "alt": "Minimal living space with a navy sofa and white chest of drawers",
+   "tags": [
+    "living"
+   ],
+   "files": {
+    "m": "assets/images/photos/living-minimal-m.webp",
+    "t": "assets/images/photos/living-minimal-t.webp",
+    "d": "assets/images/photos/living-minimal-d.webp"
+   }
+  },
+  "conference-city": {
+   "unsplashId": "1517502884422-41eaead166d4",
+   "sourceUrl": "https://images.unsplash.com/photo-1517502884422-41eaead166d4",
+   "alt": "Conference room with a long timber table and city view",
+   "tags": [
+    "office",
+    "conference"
+   ],
+   "files": {
+    "m": "assets/images/photos/conference-city-m.webp",
+    "t": "assets/images/photos/conference-city-t.webp",
+    "d": "assets/images/photos/conference-city-d.webp"
+   }
+  },
+  "dining-nook": {
+   "unsplashId": "1519710164239-da123dc03ef4",
+   "sourceUrl": "https://images.unsplash.com/photo-1519710164239-da123dc03ef4",
+   "alt": "Light dining nook with a round table and plants",
+   "tags": [
+    "dining"
+   ],
+   "files": {
+    "m": "assets/images/photos/dining-nook-m.webp",
+    "t": "assets/images/photos/dining-nook-t.webp",
+    "d": "assets/images/photos/dining-nook-d.webp"
+   }
+  },
+  "bedroom-grey": {
+   "unsplashId": "1522771739844-6a9f6d5f14af",
+   "sourceUrl": "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af",
+   "alt": "Calm grey bedroom with patterned cushions and bedside lamp",
+   "tags": [
+    "bedroom"
+   ],
+   "files": {
+    "m": "assets/images/photos/bedroom-grey-m.webp",
+    "t": "assets/images/photos/bedroom-grey-t.webp",
+    "d": "assets/images/photos/bedroom-grey-d.webp"
+   }
+  },
+  "office-lounge": {
+   "unsplashId": "1524758631624-e2822e304c36",
+   "sourceUrl": "https://images.unsplash.com/photo-1524758631624-e2822e304c36",
+   "alt": "Office lounge with soft seating and a reading lamp",
+   "tags": [
+    "office"
+   ],
+   "files": {
+    "m": "assets/images/photos/office-lounge-m.webp",
+    "t": "assets/images/photos/office-lounge-t.webp",
+    "d": "assets/images/photos/office-lounge-d.webp"
+   }
+  },
+  "bedroom-orange": {
+   "unsplashId": "1540518614846-7eded433c457",
+   "sourceUrl": "https://images.unsplash.com/photo-1540518614846-7eded433c457",
+   "alt": "Bedroom with orange ottomans and an abstract artwork",
+   "tags": [
+    "bedroom"
+   ],
+   "files": {
+    "m": "assets/images/photos/bedroom-orange-m.webp",
+    "t": "assets/images/photos/bedroom-orange-t.webp",
+    "d": "assets/images/photos/bedroom-orange-d.webp"
+   }
+  },
+  "living-sectional": {
+   "unsplashId": "1550581190-9c1c48d21d6c",
+   "sourceUrl": "https://images.unsplash.com/photo-1550581190-9c1c48d21d6c",
+   "alt": "Living room with dark sectional sofa and timber wall panel",
+   "tags": [
+    "living",
+    "wall"
+   ],
+   "files": {
+    "m": "assets/images/photos/living-sectional-m.webp",
+    "t": "assets/images/photos/living-sectional-t.webp",
+    "d": "assets/images/photos/living-sectional-d.webp"
+   }
+  },
+  "bath-white": {
+   "unsplashId": "1552321554-5fefe8c9ef14",
+   "sourceUrl": "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14",
+   "alt": "White bathroom with a wall-hung basin and plants",
+   "tags": [
+    "bathroom"
+   ],
+   "files": {
+    "m": "assets/images/photos/bath-white-m.webp",
+    "t": "assets/images/photos/bath-white-t.webp",
+    "d": "assets/images/photos/bath-white-d.webp"
+   }
+  },
+  "bedroom-mirror": {
+   "unsplashId": "1556020685-ae41abfc9365",
+   "sourceUrl": "https://images.unsplash.com/photo-1556020685-ae41abfc9365",
+   "alt": "Bedroom console with round mirror and indoor plant",
+   "tags": [
+    "bedroom",
+    "pooja"
+   ],
+   "files": {
+    "m": "assets/images/photos/bedroom-mirror-m.webp",
+    "t": "assets/images/photos/bedroom-mirror-t.webp",
+    "d": "assets/images/photos/bedroom-mirror-d.webp"
+   }
+  },
+  "kitchen-bright": {
+   "unsplashId": "1556911220-bff31c812dba",
+   "sourceUrl": "https://images.unsplash.com/photo-1556911220-bff31c812dba",
+   "alt": "Bright kitchen with handle-less upper cabinets",
+   "tags": [
+    "kitchen"
+   ],
+   "files": {
+    "m": "assets/images/photos/kitchen-bright-m.webp",
+    "t": "assets/images/photos/kitchen-bright-t.webp",
+    "d": "assets/images/photos/kitchen-bright-d.webp"
+   }
+  },
+  "kitchen-classic": {
+   "unsplashId": "1556912173-3bb406ef7e77",
+   "sourceUrl": "https://images.unsplash.com/photo-1556912173-3bb406ef7e77",
+   "alt": "Classic white shaker kitchen with marble counter",
+   "tags": [
+    "kitchen",
+    "crockery"
+   ],
+   "files": {
+    "m": "assets/images/photos/kitchen-classic-m.webp",
+    "t": "assets/images/photos/kitchen-classic-t.webp",
+    "d": "assets/images/photos/kitchen-classic-d.webp"
+   }
+  },
+  "wardrobe-wood": {
+   "unsplashId": "1558997519-83ea9252edf8",
+   "sourceUrl": "https://images.unsplash.com/photo-1558997519-83ea9252edf8",
+   "alt": "Tall walnut wardrobe shutter",
+   "tags": [
+    "wardrobe",
+    "door"
+   ],
+   "files": {
+    "m": "assets/images/photos/wardrobe-wood-m.webp",
+    "t": "assets/images/photos/wardrobe-wood-t.webp",
+    "d": "assets/images/photos/wardrobe-wood-d.webp"
+   }
+  },
+  "living-open": {
+   "unsplashId": "1560448204-e02f11c3d0e2",
+   "sourceUrl": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2",
+   "alt": "Open living and dining area with large windows",
+   "tags": [
+    "living",
+    "dining"
+   ],
+   "files": {
+    "m": "assets/images/photos/living-open-m.webp",
+    "t": "assets/images/photos/living-open-t.webp",
+    "d": "assets/images/photos/living-open-d.webp"
+   }
+  },
+  "decor-corner": {
+   "unsplashId": "1562663474-6cbb3eaa4d14",
+   "sourceUrl": "https://images.unsplash.com/photo-1562663474-6cbb3eaa4d14",
+   "alt": "Styled corner with side table, plant and throw",
+   "tags": [
+    "living",
+    "style"
+   ],
+   "files": {
+    "m": "assets/images/photos/decor-corner-m.webp",
+    "t": "assets/images/photos/decor-corner-t.webp",
+    "d": "assets/images/photos/decor-corner-d.webp"
+   }
+  },
+  "living-evening": {
+   "unsplashId": "1564078516393-cf04bd966897",
+   "sourceUrl": "https://images.unsplash.com/photo-1564078516393-cf04bd966897",
+   "alt": "Double-height living room at dusk with warm lighting",
+   "tags": [
+    "living",
+    "lights"
+   ],
+   "files": {
+    "m": "assets/images/photos/living-evening-m.webp",
+    "t": "assets/images/photos/living-evening-t.webp",
+    "d": "assets/images/photos/living-evening-d.webp"
+   }
+  },
+  "kitchen-sink": {
+   "unsplashId": "1565538810643-b5bdb714032a",
+   "sourceUrl": "https://images.unsplash.com/photo-1565538810643-b5bdb714032a",
+   "alt": "Kitchen counter with brass tap and herb plants",
+   "tags": [
+    "kitchen",
+    "plumbing"
+   ],
+   "files": {
+    "m": "assets/images/photos/kitchen-sink-m.webp",
+    "t": "assets/images/photos/kitchen-sink-t.webp",
+    "d": "assets/images/photos/kitchen-sink-d.webp"
+   }
+  },
+  "living-white": {
+   "unsplashId": "1567767292278-a4f21aa2d36e",
+   "sourceUrl": "https://images.unsplash.com/photo-1567767292278-a4f21aa2d36e",
+   "alt": "White living room with grey sofa and glass coffee table",
+   "tags": [
+    "living"
+   ],
+   "files": {
+    "m": "assets/images/photos/living-white-m.webp",
+    "t": "assets/images/photos/living-white-t.webp",
+    "d": "assets/images/photos/living-white-d.webp"
+   }
+  },
+  "bedroom-cozy": {
+   "unsplashId": "1571508601891-ca5e7a713859",
+   "sourceUrl": "https://images.unsplash.com/photo-1571508601891-ca5e7a713859",
+   "alt": "Cosy bedroom with cushions, frames and plants",
+   "tags": [
+    "bedroom"
+   ],
+   "files": {
+    "m": "assets/images/photos/bedroom-cozy-m.webp",
+    "t": "assets/images/photos/bedroom-cozy-t.webp",
+    "d": "assets/images/photos/bedroom-cozy-d.webp"
+   }
+  },
+  "kitchen-fern": {
+   "unsplashId": "1574739782594-db4ead022697",
+   "sourceUrl": "https://images.unsplash.com/photo-1574739782594-db4ead022697",
+   "alt": "White kitchen with a fern on the counter",
+   "tags": [
+    "kitchen"
+   ],
+   "files": {
+    "m": "assets/images/photos/kitchen-fern-m.webp",
+    "t": "assets/images/photos/kitchen-fern-t.webp",
+    "d": "assets/images/photos/kitchen-fern-d.webp"
+   }
+  },
+  "living-calm": {
+   "unsplashId": "1583847268964-b28dc8f51f92",
+   "sourceUrl": "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92",
+   "alt": "Calm living room with linen sofa and framed prints",
+   "tags": [
+    "living",
+    "style"
+   ],
+   "files": {
+    "m": "assets/images/photos/living-calm-m.webp",
+    "t": "assets/images/photos/living-calm-t.webp",
+    "d": "assets/images/photos/living-calm-d.webp"
+   }
+  },
+  "bath-shower": {
+   "unsplashId": "1584622650111-993a426fbf0a",
+   "sourceUrl": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a",
+   "alt": "Bathroom with glass shower enclosure and timber vanity",
+   "tags": [
+    "bathroom",
+    "plumbing"
+   ],
+   "files": {
+    "m": "assets/images/photos/bath-shower-m.webp",
+    "t": "assets/images/photos/bath-shower-t.webp",
+    "d": "assets/images/photos/bath-shower-d.webp"
+   }
+  },
+  "living-retro": {
+   "unsplashId": "1585412727339-54e4bae3bbf9",
+   "sourceUrl": "https://images.unsplash.com/photo-1585412727339-54e4bae3bbf9",
+   "alt": "Living room with mid-century furniture and open shelving",
+   "tags": [
+    "living"
+   ],
+   "files": {
+    "m": "assets/images/photos/living-retro-m.webp",
+    "t": "assets/images/photos/living-retro-t.webp",
+    "d": "assets/images/photos/living-retro-d.webp"
+   }
+  },
+  "living-yellow": {
+   "unsplashId": "1586023492125-27b2c045efd7",
+   "sourceUrl": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7",
+   "alt": "Living corner with a yellow armchair and floor lamp",
+   "tags": [
+    "living",
+    "style"
+   ],
+   "files": {
+    "m": "assets/images/photos/living-yellow-m.webp",
+    "t": "assets/images/photos/living-yellow-t.webp",
+    "d": "assets/images/photos/living-yellow-d.webp"
+   }
+  },
+  "bedroom-black": {
+   "unsplashId": "1586105251261-72a756497a11",
+   "sourceUrl": "https://images.unsplash.com/photo-1586105251261-72a756497a11",
+   "alt": "Bedroom with black headboard wall and mustard cushion",
+   "tags": [
+    "bedroom",
+    "wall"
+   ],
+   "files": {
+    "m": "assets/images/photos/bedroom-black-m.webp",
+    "t": "assets/images/photos/bedroom-black-t.webp",
+    "d": "assets/images/photos/bedroom-black-d.webp"
+   }
+  },
+  "workshop": {
+   "unsplashId": "1589939705384-5185137a7f0f",
+   "sourceUrl": "https://images.unsplash.com/photo-1589939705384-5185137a7f0f",
+   "alt": "Carpenter cutting timber in a joinery workshop",
+   "tags": [
+    "process"
+   ],
+   "files": {
+    "m": "assets/images/photos/workshop-m.webp",
+    "t": "assets/images/photos/workshop-t.webp",
+    "d": "assets/images/photos/workshop-d.webp"
+   }
+  },
+  "bedroom-hotel": {
+   "unsplashId": "1590490360182-c33d57733427",
+   "sourceUrl": "https://images.unsplash.com/photo-1590490360182-c33d57733427",
+   "alt": "Hotel-style bedroom with sofa and warm lamps",
+   "tags": [
+    "bedroom",
+    "commercial"
+   ],
+   "files": {
+    "m": "assets/images/photos/bedroom-hotel-m.webp",
+    "t": "assets/images/photos/bedroom-hotel-t.webp",
+    "d": "assets/images/photos/bedroom-hotel-d.webp"
+   }
+  },
+  "tv-shelves": {
+   "unsplashId": "1594026112284-02bb6f3352fe",
+   "sourceUrl": "https://images.unsplash.com/photo-1594026112284-02bb6f3352fe",
+   "alt": "Floating TV unit with wall shelves",
+   "tags": [
+    "tv"
+   ],
+   "files": {
+    "m": "assets/images/photos/tv-shelves-m.webp",
+    "t": "assets/images/photos/tv-shelves-t.webp",
+    "d": "assets/images/photos/tv-shelves-d.webp"
+   }
+  },
+  "wardrobe-shelves": {
+   "unsplashId": "1595428774223-ef52624120d2",
+   "sourceUrl": "https://images.unsplash.com/photo-1595428774223-ef52624120d2",
+   "alt": "Open wardrobe shelving in light oak",
+   "tags": [
+    "wardrobe",
+    "crockery"
+   ],
+   "files": {
+    "m": "assets/images/photos/wardrobe-shelves-m.webp",
+    "t": "assets/images/photos/wardrobe-shelves-t.webp",
+    "d": "assets/images/photos/wardrobe-shelves-d.webp"
+   }
+  },
+  "bedroom-white": {
+   "unsplashId": "1595526114035-0d45ed16cfbf",
+   "sourceUrl": "https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf",
+   "alt": "White bedroom with dark accent chair",
+   "tags": [
+    "bedroom"
+   ],
+   "files": {
+    "m": "assets/images/photos/bedroom-white-m.webp",
+    "t": "assets/images/photos/bedroom-white-t.webp",
+    "d": "assets/images/photos/bedroom-white-d.webp"
+   }
+  },
+  "living-ceiling": {
+   "unsplashId": "1598928506311-c55ded91a20c",
+   "sourceUrl": "https://images.unsplash.com/photo-1598928506311-c55ded91a20c",
+   "alt": "Living room with coffered false ceiling and built-in shelves",
+   "tags": [
+    "living",
+    "ceiling"
+   ],
+   "files": {
+    "m": "assets/images/photos/living-ceiling-m.webp",
+    "t": "assets/images/photos/living-ceiling-t.webp",
+    "d": "assets/images/photos/living-ceiling-d.webp"
+   }
+  },
+  "exterior-clad": {
+   "unsplashId": "1600047509807-ba8f99d2cdde",
+   "sourceUrl": "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde",
+   "alt": "Modern home facade with timber cladding panel",
+   "tags": [
+    "cladding",
+    "outdoor"
+   ],
+   "files": {
+    "m": "assets/images/photos/exterior-clad-m.webp",
+    "t": "assets/images/photos/exterior-clad-t.webp",
+    "d": "assets/images/photos/exterior-clad-d.webp"
+   }
+  },
+  "living-grey": {
+   "unsplashId": "1600121848594-d8644e57abab",
+   "sourceUrl": "https://images.unsplash.com/photo-1600121848594-d8644e57abab",
+   "alt": "Grey living room with wall-mounted TV unit",
+   "tags": [
+    "living",
+    "tv"
+   ],
+   "files": {
+    "m": "assets/images/photos/living-grey-m.webp",
+    "t": "assets/images/photos/living-grey-t.webp",
+    "d": "assets/images/photos/living-grey-d.webp"
+   }
+  },
+  "living-arch": {
+   "unsplashId": "1600210491892-03d54c0aaf87",
+   "sourceUrl": "https://images.unsplash.com/photo-1600210491892-03d54c0aaf87",
+   "alt": "Living room with arched windows and exposed beams",
+   "tags": [
+    "living",
+    "style"
+   ],
+   "files": {
+    "m": "assets/images/photos/living-arch-m.webp",
+    "t": "assets/images/photos/living-arch-t.webp",
+    "d": "assets/images/photos/living-arch-d.webp"
+   }
+  },
+  "living-gallery": {
+   "unsplashId": "1600210492486-724fe5c67fb0",
+   "sourceUrl": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0",
+   "alt": "Living room with a gallery wall and leather sofa",
+   "tags": [
+    "living",
+    "wall"
+   ],
+   "files": {
+    "m": "assets/images/photos/living-gallery-m.webp",
+    "t": "assets/images/photos/living-gallery-t.webp",
+    "d": "assets/images/photos/living-gallery-d.webp"
+   }
+  },
+  "kitchen-lshape": {
+   "unsplashId": "1600489000022-c2086d79f9d4",
+   "sourceUrl": "https://images.unsplash.com/photo-1600489000022-c2086d79f9d4",
+   "alt": "L-shaped kitchen with charcoal base units and open shelves",
+   "tags": [
+    "kitchen"
+   ],
+   "files": {
+    "m": "assets/images/photos/kitchen-lshape-m.webp",
+    "t": "assets/images/photos/kitchen-lshape-t.webp",
+    "d": "assets/images/photos/kitchen-lshape-d.webp"
+   }
+  },
+  "study-green": {
+   "unsplashId": "1600494603989-9650cf6ddd3d",
+   "sourceUrl": "https://images.unsplash.com/photo-1600494603989-9650cf6ddd3d",
+   "alt": "Study with sage green accent wall and timber desk",
+   "tags": [
+    "indoor",
+    "wallpaper",
+    "painting"
+   ],
+   "files": {
+    "m": "assets/images/photos/study-green-m.webp",
+    "t": "assets/images/photos/study-green-t.webp",
+    "d": "assets/images/photos/study-green-d.webp"
+   }
+  },
+  "bath-tub": {
+   "unsplashId": "1600566752355-35792bedcfea",
+   "sourceUrl": "https://images.unsplash.com/photo-1600566752355-35792bedcfea",
+   "alt": "Bathroom with freestanding tub and grey tiles",
+   "tags": [
+    "bathroom"
+   ],
+   "files": {
+    "m": "assets/images/photos/bath-tub-m.webp",
+    "t": "assets/images/photos/bath-tub-t.webp",
+    "d": "assets/images/photos/bath-tub-d.webp"
+   }
+  },
+  "exterior-day": {
+   "unsplashId": "1600566753190-17f0baa2a6c3",
+   "sourceUrl": "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3",
+   "alt": "Contemporary home exterior with timber and black cladding",
+   "tags": [
+    "outdoor",
+    "cladding"
+   ],
+   "files": {
+    "m": "assets/images/photos/exterior-day-m.webp",
+    "t": "assets/images/photos/exterior-day-t.webp",
+    "d": "assets/images/photos/exterior-day-d.webp"
+   }
+  },
+  "glass-stair": {
+   "unsplashId": "1600573472550-8090b5e0745e",
+   "sourceUrl": "https://images.unsplash.com/photo-1600573472550-8090b5e0745e",
+   "alt": "Glass facade with a floating steel staircase",
+   "tags": [
+    "glazing",
+    "indoor"
+   ],
+   "files": {
+    "m": "assets/images/photos/glass-stair-m.webp",
+    "t": "assets/images/photos/glass-stair-t.webp",
+    "d": "assets/images/photos/glass-stair-d.webp"
+   }
+  },
+  "kitchen-pendant": {
+   "unsplashId": "1600585152220-90363fe7e115",
+   "sourceUrl": "https://images.unsplash.com/photo-1600585152220-90363fe7e115",
+   "alt": "Kitchen with timber island and pendant lights",
+   "tags": [
+    "kitchen",
+    "lights"
+   ],
+   "files": {
+    "m": "assets/images/photos/kitchen-pendant-m.webp",
+    "t": "assets/images/photos/kitchen-pendant-t.webp",
+    "d": "assets/images/photos/kitchen-pendant-d.webp"
+   }
+  },
+  "exterior-night": {
+   "unsplashId": "1600585154340-be6161a56a0c",
+   "sourceUrl": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c",
+   "alt": "Modern home lit up at night",
+   "tags": [
+    "outdoor",
+    "lights"
+   ],
+   "files": {
+    "m": "assets/images/photos/exterior-night-m.webp",
+    "t": "assets/images/photos/exterior-night-t.webp",
+    "d": "assets/images/photos/exterior-night-d.webp"
+   }
+  },
+  "living-modern": {
+   "unsplashId": "1600607687939-ce8a6c25118c",
+   "sourceUrl": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c",
+   "alt": "Modern living room with timber wall feature",
+   "tags": [
+    "living",
+    "wall"
+   ],
+   "files": {
+    "m": "assets/images/photos/living-modern-m.webp",
+    "t": "assets/images/photos/living-modern-t.webp",
+    "d": "assets/images/photos/living-modern-d.webp"
+   }
+  },
+  "living-sofa": {
+   "unsplashId": "1603794067602-9feaa4f70e0c",
+   "sourceUrl": "https://images.unsplash.com/photo-1603794067602-9feaa4f70e0c",
+   "alt": "Grey sofa with oval coffee table and palm",
+   "tags": [
+    "living"
+   ],
+   "files": {
+    "m": "assets/images/photos/living-sofa-m.webp",
+    "t": "assets/images/photos/living-sofa-t.webp",
+    "d": "assets/images/photos/living-sofa-d.webp"
+   }
+  },
+  "living-dining": {
+   "unsplashId": "1604014237800-1c9102c219da",
+   "sourceUrl": "https://images.unsplash.com/photo-1604014237800-1c9102c219da",
+   "alt": "Open living and dining with skylight",
+   "tags": [
+    "living",
+    "dining"
+   ],
+   "files": {
+    "m": "assets/images/photos/living-dining-m.webp",
+    "t": "assets/images/photos/living-dining-t.webp",
+    "d": "assets/images/photos/living-dining-d.webp"
+   }
+  },
+  "bedroom-soft": {
+   "unsplashId": "1609766857041-ed402ea8069a",
+   "sourceUrl": "https://images.unsplash.com/photo-1609766857041-ed402ea8069a",
+   "alt": "Soft neutral bedroom with round mirror",
+   "tags": [
+    "bedroom"
+   ],
+   "files": {
+    "m": "assets/images/photos/bedroom-soft-m.webp",
+    "t": "assets/images/photos/bedroom-soft-t.webp",
+    "d": "assets/images/photos/bedroom-soft-d.webp"
+   }
+  },
+  "living-rattan": {
+   "unsplashId": "1615529182904-14819c35db37",
+   "sourceUrl": "https://images.unsplash.com/photo-1615529182904-14819c35db37",
+   "alt": "Living room with rattan pendants and gallery frames",
+   "tags": [
+    "living",
+    "style",
+    "lights"
+   ],
+   "files": {
+    "m": "assets/images/photos/living-rattan-m.webp",
+    "t": "assets/images/photos/living-rattan-t.webp",
+    "d": "assets/images/photos/living-rattan-d.webp"
+   }
+  },
+  "living-teal": {
+   "unsplashId": "1615873968403-89e068629265",
+   "sourceUrl": "https://images.unsplash.com/photo-1615873968403-89e068629265",
+   "alt": "Living room with teal wall and tan sofa",
+   "tags": [
+    "living",
+    "painting",
+    "wallpaper"
+   ],
+   "files": {
+    "m": "assets/images/photos/living-teal-m.webp",
+    "t": "assets/images/photos/living-teal-t.webp",
+    "d": "assets/images/photos/living-teal-d.webp"
+   }
+  },
+  "bedroom-boho": {
+   "unsplashId": "1615874959474-d609969a20ed",
+   "sourceUrl": "https://images.unsplash.com/photo-1615874959474-d609969a20ed",
+   "alt": "Boho bedroom with hanging plants",
+   "tags": [
+    "bedroom",
+    "style"
+   ],
+   "files": {
+    "m": "assets/images/photos/bedroom-boho-m.webp",
+    "t": "assets/images/photos/bedroom-boho-t.webp",
+    "d": "assets/images/photos/bedroom-boho-d.webp"
+   }
+  },
+  "console-plants": {
+   "unsplashId": "1616046229478-9901c5536a45",
+   "sourceUrl": "https://images.unsplash.com/photo-1616046229478-9901c5536a45",
+   "alt": "Timber console with round mirror and plants",
+   "tags": [
+    "pooja",
+    "living"
+   ],
+   "files": {
+    "m": "assets/images/photos/console-plants-m.webp",
+    "t": "assets/images/photos/console-plants-t.webp",
+    "d": "assets/images/photos/console-plants-d.webp"
+   }
+  },
+  "living-bright": {
+   "unsplashId": "1616137466211-f939a420be84",
+   "sourceUrl": "https://images.unsplash.com/photo-1616137466211-f939a420be84",
+   "alt": "Bright living room with tall windows",
+   "tags": [
+    "living"
+   ],
+   "files": {
+    "m": "assets/images/photos/living-bright-m.webp",
+    "t": "assets/images/photos/living-bright-t.webp",
+    "d": "assets/images/photos/living-bright-d.webp"
+   }
+  },
+  "living-lounge": {
+   "unsplashId": "1616486338812-3dadae4b4ace",
+   "sourceUrl": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace",
+   "alt": "Lounge with sectional sofa and wall art",
+   "tags": [
+    "living"
+   ],
+   "files": {
+    "m": "assets/images/photos/living-lounge-m.webp",
+    "t": "assets/images/photos/living-lounge-t.webp",
+    "d": "assets/images/photos/living-lounge-d.webp"
+   }
+  },
+  "bedroom-dark": {
+   "unsplashId": "1616594039964-ae9021a400a0",
+   "sourceUrl": "https://images.unsplash.com/photo-1616594039964-ae9021a400a0",
+   "alt": "Bedroom with dark walls and brass chandelier",
+   "tags": [
+    "bedroom",
+    "lights"
+   ],
+   "files": {
+    "m": "assets/images/photos/bedroom-dark-m.webp",
+    "t": "assets/images/photos/bedroom-dark-t.webp",
+    "d": "assets/images/photos/bedroom-dark-d.webp"
+   }
+  },
+  "bedroom-chandelier": {
+   "unsplashId": "1617098900591-3f90928e8c54",
+   "sourceUrl": "https://images.unsplash.com/photo-1617098900591-3f90928e8c54",
+   "alt": "Bedroom with crystal chandelier and art panels",
+   "tags": [
+    "bedroom",
+    "lights"
+   ],
+   "files": {
+    "m": "assets/images/photos/bedroom-chandelier-m.webp",
+    "t": "assets/images/photos/bedroom-chandelier-t.webp",
+    "d": "assets/images/photos/bedroom-chandelier-d.webp"
+   }
+  },
+  "bedroom-feature": {
+   "unsplashId": "1617104678098-de229db51175",
+   "sourceUrl": "https://images.unsplash.com/photo-1617104678098-de229db51175",
+   "alt": "Bedroom with dark feature wall and large windows",
+   "tags": [
+    "bedroom",
+    "wall"
+   ],
+   "files": {
+    "m": "assets/images/photos/bedroom-feature-m.webp",
+    "t": "assets/images/photos/bedroom-feature-t.webp",
+    "d": "assets/images/photos/bedroom-feature-d.webp"
+   }
+  },
+  "dining-green": {
+   "unsplashId": "1617806118233-18e1de247200",
+   "sourceUrl": "https://images.unsplash.com/photo-1617806118233-18e1de247200",
+   "alt": "Dining room with green velvet chairs and round mirror",
+   "tags": [
+    "dining"
+   ],
+   "files": {
+    "m": "assets/images/photos/dining-green-m.webp",
+    "t": "assets/images/photos/dining-green-t.webp",
+    "d": "assets/images/photos/dining-green-d.webp"
+   }
+  },
+  "console-mirror": {
+   "unsplashId": "1618219908412-a29a1bb7b86e",
+   "sourceUrl": "https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e",
+   "alt": "Sideboard with round mirror and rattan lamp",
+   "tags": [
+    "pooja",
+    "crockery"
+   ],
+   "files": {
+    "m": "assets/images/photos/console-mirror-m.webp",
+    "t": "assets/images/photos/console-mirror-t.webp",
+    "d": "assets/images/photos/console-mirror-d.webp"
+   }
+  },
+  "console-brass": {
+   "unsplashId": "1618220179428-22790b461013",
+   "sourceUrl": "https://images.unsplash.com/photo-1618220179428-22790b461013",
+   "alt": "Brass console styled with mirror and plants",
+   "tags": [
+    "pooja",
+    "style"
+   ],
+   "files": {
+    "m": "assets/images/photos/console-brass-m.webp",
+    "t": "assets/images/photos/console-brass-t.webp",
+    "d": "assets/images/photos/console-brass-d.webp"
+   }
+  },
+  "bedroom-blue": {
+   "unsplashId": "1618221118493-9cfa1a1c00da",
+   "sourceUrl": "https://images.unsplash.com/photo-1618221118493-9cfa1a1c00da",
+   "alt": "Bedroom with blue wall and woven pendant",
+   "tags": [
+    "bedroom",
+    "painting"
+   ],
+   "files": {
+    "m": "assets/images/photos/bedroom-blue-m.webp",
+    "t": "assets/images/photos/bedroom-blue-t.webp",
+    "d": "assets/images/photos/bedroom-blue-d.webp"
+   }
+  },
+  "living-warm": {
+   "unsplashId": "1618221195710-dd6b41faaea6",
+   "sourceUrl": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6",
+   "alt": "Warm living room with clerestory window",
+   "tags": [
+    "living"
+   ],
+   "files": {
+    "m": "assets/images/photos/living-warm-m.webp",
+    "t": "assets/images/photos/living-warm-t.webp",
+    "d": "assets/images/photos/living-warm-d.webp"
+   }
+  },
+  "bath-stone": {
+   "unsplashId": "1620626011761-996317b8d101",
+   "sourceUrl": "https://images.unsplash.com/photo-1620626011761-996317b8d101",
+   "alt": "Bathroom with freestanding tub and plants",
+   "tags": [
+    "bathroom"
+   ],
+   "files": {
+    "m": "assets/images/photos/bath-stone-m.webp",
+    "t": "assets/images/photos/bath-stone-t.webp",
+    "d": "assets/images/photos/bath-stone-d.webp"
+   }
+  },
+  "bedroom-suite": {
+   "unsplashId": "1631049307264-da0ec9d70304",
+   "sourceUrl": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304",
+   "alt": "Bedroom suite with upholstered headboard",
+   "tags": [
+    "bedroom",
+    "commercial"
+   ],
+   "files": {
+    "m": "assets/images/photos/bedroom-suite-m.webp",
+    "t": "assets/images/photos/bedroom-suite-t.webp",
+    "d": "assets/images/photos/bedroom-suite-d.webp"
+   }
+  },
+  "living-airy": {
+   "unsplashId": "1631679706909-1844bbd07221",
+   "sourceUrl": "https://images.unsplash.com/photo-1631679706909-1844bbd07221",
+   "alt": "Airy living room with round mirrors and white sofa",
+   "tags": [
+    "living"
+   ],
+   "files": {
+    "m": "assets/images/photos/living-airy-m.webp",
+    "t": "assets/images/photos/living-airy-t.webp",
+    "d": "assets/images/photos/living-airy-d.webp"
+   }
+  },
+  "retail-store": {
+   "unsplashId": "1441986300917-64674bd600d8",
+   "sourceUrl": "https://images.unsplash.com/photo-1441986300917-64674bd600d8",
+   "alt": "Retail store with display tables and wall racks",
+   "tags": [
+    "commercial"
+   ],
+   "files": {
+    "m": "assets/images/photos/retail-store-m.webp",
+    "t": "assets/images/photos/retail-store-t.webp",
+    "d": "assets/images/photos/retail-store-d.webp"
+   }
+  },
+  "conference-glazing": {
+   "unsplashId": "1462826303086-329426d1aef5",
+   "sourceUrl": "https://images.unsplash.com/photo-1462826303086-329426d1aef5",
+   "alt": "Conference room with full-height glazing",
+   "tags": [
+    "office",
+    "glazing",
+    "conference"
+   ],
+   "files": {
+    "m": "assets/images/photos/conference-glazing-m.webp",
+    "t": "assets/images/photos/conference-glazing-t.webp",
+    "d": "assets/images/photos/conference-glazing-d.webp"
+   }
+  },
+  "glass-towers": {
+   "unsplashId": "1486406146926-c627a92ad1ab",
+   "sourceUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab",
+   "alt": "Glass curtain-wall towers",
+   "tags": [
+    "glazing",
+    "cladding"
+   ],
+   "files": {
+    "m": "assets/images/photos/glass-towers-m.webp",
+    "t": "assets/images/photos/glass-towers-t.webp",
+    "d": "assets/images/photos/glass-towers-d.webp"
+   }
+  },
+  "office-window": {
+   "unsplashId": "1497215728101-856f4ea42174",
+   "sourceUrl": "https://images.unsplash.com/photo-1497215728101-856f4ea42174",
+   "alt": "Office desk by a large window with plants",
+   "tags": [
+    "office"
+   ],
+   "files": {
+    "m": "assets/images/photos/office-window-m.webp",
+    "t": "assets/images/photos/office-window-t.webp",
+    "d": "assets/images/photos/office-window-d.webp"
+   }
+  },
+  "glass-corridor": {
+   "unsplashId": "1497366412874-3415097a27e7",
+   "sourceUrl": "https://images.unsplash.com/photo-1497366412874-3415097a27e7",
+   "alt": "Corridor lined with glass partitions",
+   "tags": [
+    "partition",
+    "glazing",
+    "door"
+   ],
+   "files": {
+    "m": "assets/images/photos/glass-corridor-m.webp",
+    "t": "assets/images/photos/glass-corridor-t.webp",
+    "d": "assets/images/photos/glass-corridor-d.webp"
+   }
+  },
+  "meeting-pendants": {
+   "unsplashId": "1497366858526-0766cadbe8fa",
+   "sourceUrl": "https://images.unsplash.com/photo-1497366858526-0766cadbe8fa",
+   "alt": "Meeting room with pink chairs under pendant lights",
+   "tags": [
+    "office",
+    "lights",
+    "conference"
+   ],
+   "files": {
+    "m": "assets/images/photos/meeting-pendants-m.webp",
+    "t": "assets/images/photos/meeting-pendants-t.webp",
+    "d": "assets/images/photos/meeting-pendants-d.webp"
+   }
+  },
+  "plans": {
+   "unsplashId": "1503387762-592deb58ef4e",
+   "sourceUrl": "https://images.unsplash.com/photo-1503387762-592deb58ef4e",
+   "alt": "Designer reviewing drawings on a desk",
+   "tags": [
+    "process"
+   ],
+   "files": {
+    "m": "assets/images/photos/plans-m.webp",
+    "t": "assets/images/photos/plans-t.webp",
+    "d": "assets/images/photos/plans-d.webp"
+   }
+  },
+  "site-work": {
+   "unsplashId": "1504307651254-35680f356dfd",
+   "sourceUrl": "https://images.unsplash.com/photo-1504307651254-35680f356dfd",
+   "alt": "Site team at work on a construction floor",
+   "tags": [
+    "process",
+    "fire"
+   ],
+   "files": {
+    "m": "assets/images/photos/site-work-m.webp",
+    "t": "assets/images/photos/site-work-t.webp",
+    "d": "assets/images/photos/site-work-d.webp"
+   }
+  },
+  "glass-facade": {
+   "unsplashId": "1511818966892-d7d671e672a2",
+   "sourceUrl": "https://images.unsplash.com/photo-1511818966892-d7d671e672a2",
+   "alt": "Glass facades of commercial buildings",
+   "tags": [
+    "glazing",
+    "cladding"
+   ],
+   "files": {
+    "m": "assets/images/photos/glass-facade-m.webp",
+    "t": "assets/images/photos/glass-facade-t.webp",
+    "d": "assets/images/photos/glass-facade-d.webp"
+   }
+  },
+  "carpentry": {
+   "unsplashId": "1513467535987-fd81bc7d62f8",
+   "sourceUrl": "https://images.unsplash.com/photo-1513467535987-fd81bc7d62f8",
+   "alt": "Carpenter cutting a timber board",
+   "tags": [
+    "process",
+    "door"
+   ],
+   "files": {
+    "m": "assets/images/photos/carpentry-m.webp",
+    "t": "assets/images/photos/carpentry-t.webp",
+    "d": "assets/images/photos/carpentry-d.webp"
+   }
+  },
+  "restaurant": {
+   "unsplashId": "1517248135467-4c7edcad34c4",
+   "sourceUrl": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4",
+   "alt": "Restaurant interior with warm pendant lighting",
+   "tags": [
+    "commercial",
+    "lights"
+   ],
+   "files": {
+    "m": "assets/images/photos/restaurant-m.webp",
+    "t": "assets/images/photos/restaurant-t.webp",
+    "d": "assets/images/photos/restaurant-d.webp"
+   }
+  },
+  "pendant-white": {
+   "unsplashId": "1524484485831-a92ffc0de03f",
+   "sourceUrl": "https://images.unsplash.com/photo-1524484485831-a92ffc0de03f",
+   "alt": "White pendant lamp over a minimal desk",
+   "tags": [
+    "lights"
+   ],
+   "files": {
+    "m": "assets/images/photos/pendant-white-m.webp",
+    "t": "assets/images/photos/pendant-white-t.webp",
+    "d": "assets/images/photos/pendant-white-d.webp"
+   }
+  },
+  "coworking": {
+   "unsplashId": "1527192491265-7e15c55b1ed2",
+   "sourceUrl": "https://images.unsplash.com/photo-1527192491265-7e15c55b1ed2",
+   "alt": "Coworking space with long shared desks",
+   "tags": [
+    "office",
+    "commercial"
+   ],
+   "files": {
+    "m": "assets/images/photos/coworking-m.webp",
+    "t": "assets/images/photos/coworking-t.webp",
+    "d": "assets/images/photos/coworking-d.webp"
+   }
+  },
+  "office-services": {
+   "unsplashId": "1531973576160-7125cd663d86",
+   "sourceUrl": "https://images.unsplash.com/photo-1531973576160-7125cd663d86",
+   "alt": "Office with exposed ducts and service lines",
+   "tags": [
+    "hvac",
+    "fire",
+    "ceiling",
+    "network"
+   ],
+   "files": {
+    "m": "assets/images/photos/office-services-m.webp",
+    "t": "assets/images/photos/office-services-t.webp",
+    "d": "assets/images/photos/office-services-d.webp"
+   }
+  },
+  "patch-panel": {
+   "unsplashId": "1544197150-b99a580bb7a8",
+   "sourceUrl": "https://images.unsplash.com/photo-1544197150-b99a580bb7a8",
+   "alt": "Network patch panel with blue cables",
+   "tags": [
+    "network"
+   ],
+   "files": {
+    "m": "assets/images/photos/patch-panel-m.webp",
+    "t": "assets/images/photos/patch-panel-t.webp",
+    "d": "assets/images/photos/patch-panel-d.webp"
+   }
+  },
+  "cafe-dining": {
+   "unsplashId": "1544457070-4cd773b4d71e",
+   "sourceUrl": "https://images.unsplash.com/photo-1544457070-4cd773b4d71e",
+   "alt": "Cafe dining area with chandelier",
+   "tags": [
+    "commercial",
+    "dining"
+   ],
+   "files": {
+    "m": "assets/images/photos/cafe-dining-m.webp",
+    "t": "assets/images/photos/cafe-dining-t.webp",
+    "d": "assets/images/photos/cafe-dining-d.webp"
+   }
+  },
+  "cafe": {
+   "unsplashId": "1554118811-1e0d58224f24",
+   "sourceUrl": "https://images.unsplash.com/photo-1554118811-1e0d58224f24",
+   "alt": "Cafe interior with plants and timber counter",
+   "tags": [
+    "commercial"
+   ],
+   "files": {
+    "m": "assets/images/photos/cafe-m.webp",
+    "t": "assets/images/photos/cafe-t.webp",
+    "d": "assets/images/photos/cafe-d.webp"
+   }
+  },
+  "restaurant-loft": {
+   "unsplashId": "1555396273-367ea4eb4db5",
+   "sourceUrl": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5",
+   "alt": "Restaurant with industrial ceiling and timber tables",
+   "tags": [
+    "commercial",
+    "ceiling"
+   ],
+   "files": {
+    "m": "assets/images/photos/restaurant-loft-m.webp",
+    "t": "assets/images/photos/restaurant-loft-t.webp",
+    "d": "assets/images/photos/restaurant-loft-d.webp"
+   }
+  },
+  "team-desk": {
+   "unsplashId": "1556761175-b413da4baf72",
+   "sourceUrl": "https://images.unsplash.com/photo-1556761175-b413da4baf72",
+   "alt": "Team working around a large desk",
+   "tags": [
+    "office",
+    "vc"
+   ],
+   "files": {
+    "m": "assets/images/photos/team-desk-m.webp",
+    "t": "assets/images/photos/team-desk-t.webp",
+    "d": "assets/images/photos/team-desk-d.webp"
+   }
+  },
+  "cctv": {
+   "unsplashId": "1557597774-9d273605dfa9",
+   "sourceUrl": "https://images.unsplash.com/photo-1557597774-9d273605dfa9",
+   "alt": "Security cameras mounted on a wall",
+   "tags": [
+    "cctv"
+   ],
+   "files": {
+    "m": "assets/images/photos/cctv-m.webp",
+    "t": "assets/images/photos/cctv-t.webp",
+    "d": "assets/images/photos/cctv-d.webp"
+   }
+  },
+  "meeting-board": {
+   "unsplashId": "1557804506-669a67965ba0",
+   "sourceUrl": "https://images.unsplash.com/photo-1557804506-669a67965ba0",
+   "alt": "Team meeting in a bright conference space",
+   "tags": [
+    "office",
+    "vc"
+   ],
+   "files": {
+    "m": "assets/images/photos/meeting-board-m.webp",
+    "t": "assets/images/photos/meeting-board-t.webp",
+    "d": "assets/images/photos/meeting-board-d.webp"
+   }
+  },
+  "smart-lock": {
+   "unsplashId": "1558002038-1055907df827",
+   "sourceUrl": "https://images.unsplash.com/photo-1558002038-1055907df827",
+   "alt": "Smart door lock controlled from a phone",
+   "tags": [
+    "access",
+    "door"
+   ],
+   "files": {
+    "m": "assets/images/photos/smart-lock-m.webp",
+    "t": "assets/images/photos/smart-lock-t.webp",
+    "d": "assets/images/photos/smart-lock-d.webp"
+   }
+  },
+  "server-rack": {
+   "unsplashId": "1558494949-ef010cbdcc31",
+   "sourceUrl": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31",
+   "alt": "Server rack with structured cabling",
+   "tags": [
+    "network"
+   ],
+   "files": {
+    "m": "assets/images/photos/server-rack-m.webp",
+    "t": "assets/images/photos/server-rack-t.webp",
+    "d": "assets/images/photos/server-rack-d.webp"
+   }
+  },
+  "paint-roller": {
+   "unsplashId": "1562259949-e8e7689d7828",
+   "sourceUrl": "https://images.unsplash.com/photo-1562259949-e8e7689d7828",
+   "alt": "Paint roller applying a blue coat",
+   "tags": [
+    "painting"
+   ],
+   "files": {
+    "m": "assets/images/photos/paint-roller-m.webp",
+    "t": "assets/images/photos/paint-roller-t.webp",
+    "d": "assets/images/photos/paint-roller-d.webp"
+   }
+  },
+  "pendant-black": {
+   "unsplashId": "1565814329452-e1efa11c5b89",
+   "sourceUrl": "https://images.unsplash.com/photo-1565814329452-e1efa11c5b89",
+   "alt": "Black pendant lamp",
+   "tags": [
+    "lights"
+   ],
+   "files": {
+    "m": "assets/images/photos/pendant-black-m.webp",
+    "t": "assets/images/photos/pendant-black-t.webp",
+    "d": "assets/images/photos/pendant-black-d.webp"
+   }
+  },
+  "retail-fashion": {
+   "unsplashId": "1567401893414-76b7b1e5a7a5",
+   "sourceUrl": "https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5",
+   "alt": "Fashion store with hanging racks",
+   "tags": [
+    "commercial"
+   ],
+   "files": {
+    "m": "assets/images/photos/retail-fashion-m.webp",
+    "t": "assets/images/photos/retail-fashion-t.webp",
+    "d": "assets/images/photos/retail-fashion-d.webp"
+   }
+  },
+  "boardroom": {
+   "unsplashId": "1571624436279-b272aff752b5",
+   "sourceUrl": "https://images.unsplash.com/photo-1571624436279-b272aff752b5",
+   "alt": "Boardroom with orange chairs and art",
+   "tags": [
+    "office",
+    "conference",
+    "vc"
+   ],
+   "files": {
+    "m": "assets/images/photos/boardroom-m.webp",
+    "t": "assets/images/photos/boardroom-t.webp",
+    "d": "assets/images/photos/boardroom-d.webp"
+   }
+  },
+  "hallway-floor": {
+   "unsplashId": "1581858726788-75bc0f6a952d",
+   "sourceUrl": "https://images.unsplash.com/photo-1581858726788-75bc0f6a952d",
+   "alt": "Hallway with light timber flooring",
+   "tags": [
+    "flooring"
+   ],
+   "files": {
+    "m": "assets/images/photos/hallway-floor-m.webp",
+    "t": "assets/images/photos/hallway-floor-t.webp",
+    "d": "assets/images/photos/hallway-floor-d.webp"
+   }
+  },
+  "living-sideboard": {
+   "unsplashId": "1585128792020-803d29415281",
+   "sourceUrl": "https://images.unsplash.com/photo-1585128792020-803d29415281",
+   "alt": "Living room with teak sideboard",
+   "tags": [
+    "living",
+    "crockery"
+   ],
+   "files": {
+    "m": "assets/images/photos/living-sideboard-m.webp",
+    "t": "assets/images/photos/living-sideboard-t.webp",
+    "d": "assets/images/photos/living-sideboard-d.webp"
+   }
+  },
+  "bath-tap": {
+   "unsplashId": "1585704032915-c3400ca199e7",
+   "sourceUrl": "https://images.unsplash.com/photo-1585704032915-c3400ca199e7",
+   "alt": "Chrome bath mixer and spout",
+   "tags": [
+    "plumbing",
+    "bathroom"
+   ],
+   "files": {
+    "m": "assets/images/photos/bath-tap-m.webp",
+    "t": "assets/images/photos/bath-tap-t.webp",
+    "d": "assets/images/photos/bath-tap-d.webp"
+   }
+  },
+  "auditorium": {
+   "unsplashId": "1587825140708-dfaf72ae4b04",
+   "sourceUrl": "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04",
+   "alt": "Auditorium with stage screens and lighting",
+   "tags": [
+    "vc",
+    "commercial",
+    "lights"
+   ],
+   "files": {
+    "m": "assets/images/photos/auditorium-m.webp",
+    "t": "assets/images/photos/auditorium-t.webp",
+    "d": "assets/images/photos/auditorium-d.webp"
+   }
+  },
+  "laptop-desk": {
+   "unsplashId": "1593642632559-0c6d3fc62b89",
+   "sourceUrl": "https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89",
+   "alt": "Desk set up for video calls",
+   "tags": [
+    "vc"
+   ],
+   "files": {
+    "m": "assets/images/photos/laptop-desk-m.webp",
+    "t": "assets/images/photos/laptop-desk-t.webp",
+    "d": "assets/images/photos/laptop-desk-d.webp"
+   }
+  },
+  "stair-living": {
+   "unsplashId": "1600047508788-786f3865b4b9",
+   "sourceUrl": "https://images.unsplash.com/photo-1600047508788-786f3865b4b9",
+   "alt": "Living room with timber staircase",
+   "tags": [
+    "indoor",
+    "flooring"
+   ],
+   "files": {
+    "m": "assets/images/photos/stair-living-m.webp",
+    "t": "assets/images/photos/stair-living-t.webp",
+    "d": "assets/images/photos/stair-living-d.webp"
+   }
+  },
+  "living-art": {
+   "unsplashId": "1600210491369-e753d80a41f3",
+   "sourceUrl": "https://images.unsplash.com/photo-1600210491369-e753d80a41f3",
+   "alt": "Living room with framed art wall",
+   "tags": [
+    "living",
+    "wall"
+   ],
+   "files": {
+    "m": "assets/images/photos/living-art-m.webp",
+    "t": "assets/images/photos/living-art-t.webp",
+    "d": "assets/images/photos/living-art-d.webp"
+   }
+  },
+  "office-hvac": {
+   "unsplashId": "1600508774634-4e11d34730e2",
+   "sourceUrl": "https://images.unsplash.com/photo-1600508774634-4e11d34730e2",
+   "alt": "Office with ceiling cassette air conditioning",
+   "tags": [
+    "hvac",
+    "office",
+    "ceiling"
+   ],
+   "files": {
+    "m": "assets/images/photos/office-hvac-m.webp",
+    "t": "assets/images/photos/office-hvac-t.webp",
+    "d": "assets/images/photos/office-hvac-d.webp"
+   }
+  },
+  "living-stair2": {
+   "unsplashId": "1600566753086-00f18fb6b3ea",
+   "sourceUrl": "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea",
+   "alt": "Living room with open staircase and timber floor",
+   "tags": [
+    "living",
+    "flooring"
+   ],
+   "files": {
+    "m": "assets/images/photos/living-stair2-m.webp",
+    "t": "assets/images/photos/living-stair2-t.webp",
+    "d": "assets/images/photos/living-stair2-d.webp"
+   }
+  },
+  "exterior-dusk": {
+   "unsplashId": "1600566753376-12c8ab7fb75b",
+   "sourceUrl": "https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b",
+   "alt": "Home exterior at dusk with lit windows",
+   "tags": [
+    "outdoor"
+   ],
+   "files": {
+    "m": "assets/images/photos/exterior-dusk-m.webp",
+    "t": "assets/images/photos/exterior-dusk-t.webp",
+    "d": "assets/images/photos/exterior-dusk-d.webp"
+   }
+  },
+  "exterior-tree": {
+   "unsplashId": "1600585154363-67eb9e2e2099",
+   "sourceUrl": "https://images.unsplash.com/photo-1600585154363-67eb9e2e2099",
+   "alt": "Black-clad home under a large tree",
+   "tags": [
+    "outdoor"
+   ],
+   "files": {
+    "m": "assets/images/photos/exterior-tree-m.webp",
+    "t": "assets/images/photos/exterior-tree-t.webp",
+    "d": "assets/images/photos/exterior-tree-d.webp"
+   }
+  },
+  "exterior-door": {
+   "unsplashId": "1600585154526-990dced4db0d",
+   "sourceUrl": "https://images.unsplash.com/photo-1600585154526-990dced4db0d",
+   "alt": "Entrance with timber door and cladding",
+   "tags": [
+    "door",
+    "cladding"
+   ],
+   "files": {
+    "m": "assets/images/photos/exterior-door-m.webp",
+    "t": "assets/images/photos/exterior-door-t.webp",
+    "d": "assets/images/photos/exterior-door-d.webp"
+   }
+  },
+  "bedroom-fan": {
+   "unsplashId": "1600607687644-c7171b42498f",
+   "sourceUrl": "https://images.unsplash.com/photo-1600607687644-c7171b42498f",
+   "alt": "Minimal bedroom with black window frames",
+   "tags": [
+    "bedroom"
+   ],
+   "files": {
+    "m": "assets/images/photos/bedroom-fan-m.webp",
+    "t": "assets/images/photos/bedroom-fan-t.webp",
+    "d": "assets/images/photos/bedroom-fan-d.webp"
+   }
+  },
+  "garden": {
+   "unsplashId": "1600607688969-a5bfcd646154",
+   "sourceUrl": "https://images.unsplash.com/photo-1600607688969-a5bfcd646154",
+   "alt": "Back garden and outdoor deck",
+   "tags": [
+    "outdoor"
+   ],
+   "files": {
+    "m": "assets/images/photos/garden-m.webp",
+    "t": "assets/images/photos/garden-t.webp",
+    "d": "assets/images/photos/garden-d.webp"
+   }
+  },
+  "dining-stair": {
+   "unsplashId": "1602872030219-ad2b9a54315c",
+   "sourceUrl": "https://images.unsplash.com/photo-1602872030219-ad2b9a54315c",
+   "alt": "Dining area with floating timber stair",
+   "tags": [
+    "dining",
+    "indoor"
+   ],
+   "files": {
+    "m": "assets/images/photos/dining-stair-m.webp",
+    "t": "assets/images/photos/dining-stair-t.webp",
+    "d": "assets/images/photos/dining-stair-d.webp"
+   }
+  },
+  "office-green": {
+   "unsplashId": "1604328698692-f76ea9498e76",
+   "sourceUrl": "https://images.unsplash.com/photo-1604328698692-f76ea9498e76",
+   "alt": "Office with plants and timber floor",
+   "tags": [
+    "office",
+    "flooring"
+   ],
+   "files": {
+    "m": "assets/images/photos/office-green-m.webp",
+    "t": "assets/images/photos/office-green-t.webp",
+    "d": "assets/images/photos/office-green-d.webp"
+   }
+  },
+  "living-shelves": {
+   "unsplashId": "1615875605825-5eb9bb5d52ac",
+   "sourceUrl": "https://images.unsplash.com/photo-1615875605825-5eb9bb5d52ac",
+   "alt": "Living room with styled open shelves",
+   "tags": [
+    "living",
+    "crockery"
+   ],
+   "files": {
+    "m": "assets/images/photos/living-shelves-m.webp",
+    "t": "assets/images/photos/living-shelves-t.webp",
+    "d": "assets/images/photos/living-shelves-d.webp"
+   }
+  },
+  "living-navy": {
+   "unsplashId": "1615971677499-5467cbab01c0",
+   "sourceUrl": "https://images.unsplash.com/photo-1615971677499-5467cbab01c0",
+   "alt": "Living room with navy wall and tan sofa",
+   "tags": [
+    "painting",
+    "wallpaper",
+    "living"
+   ],
+   "files": {
+    "m": "assets/images/photos/living-navy-m.webp",
+    "t": "assets/images/photos/living-navy-t.webp",
+    "d": "assets/images/photos/living-navy-d.webp"
+   }
+  },
+  "chair-floor": {
+   "unsplashId": "1616627547584-bf28cee262db",
+   "sourceUrl": "https://images.unsplash.com/photo-1616627547584-bf28cee262db",
+   "alt": "Mustard chair on polished floor",
+   "tags": [
+    "flooring"
+   ],
+   "files": {
+    "m": "assets/images/photos/chair-floor-m.webp",
+    "t": "assets/images/photos/chair-floor-t.webp",
+    "d": "assets/images/photos/chair-floor-d.webp"
+   }
+  },
+  "kitchen-garden": {
+   "unsplashId": "1617228069096-4638a7ffc906",
+   "sourceUrl": "https://images.unsplash.com/photo-1617228069096-4638a7ffc906",
+   "alt": "Kitchen with garden window",
+   "tags": [
+    "kitchen"
+   ],
+   "files": {
+    "m": "assets/images/photos/kitchen-garden-m.webp",
+    "t": "assets/images/photos/kitchen-garden-t.webp",
+    "d": "assets/images/photos/kitchen-garden-d.webp"
+   }
+  },
+  "bedroom-timber": {
+   "unsplashId": "1617325247661-675ab4b64ae2",
+   "sourceUrl": "https://images.unsplash.com/photo-1617325247661-675ab4b64ae2",
+   "alt": "Bedroom with timber bed platform",
+   "tags": [
+    "bedroom"
+   ],
+   "files": {
+    "m": "assets/images/photos/bedroom-timber-m.webp",
+    "t": "assets/images/photos/bedroom-timber-t.webp",
+    "d": "assets/images/photos/bedroom-timber-d.webp"
+   }
+  },
+  "wall-art": {
+   "unsplashId": "1618220048045-10a6dbdf83e0",
+   "sourceUrl": "https://images.unsplash.com/photo-1618220048045-10a6dbdf83e0",
+   "alt": "Wall of framed art above a sideboard",
+   "tags": [
+    "wall",
+    "wallpaper"
+   ],
+   "files": {
+    "m": "assets/images/photos/wall-art-m.webp",
+    "t": "assets/images/photos/wall-art-t.webp",
+    "d": "assets/images/photos/wall-art-d.webp"
+   }
+  },
+  "electrician": {
+   "unsplashId": "1621905251918-48416bd8575a",
+   "sourceUrl": "https://images.unsplash.com/photo-1621905251918-48416bd8575a",
+   "alt": "Electrician working on a distribution board",
+   "tags": [
+    "electrical"
+   ],
+   "files": {
+    "m": "assets/images/photos/electrician-m.webp",
+    "t": "assets/images/photos/electrician-t.webp",
+    "d": "assets/images/photos/electrician-d.webp"
+   }
+  },
+  "electrician-2": {
+   "unsplashId": "1621905252507-b35492cc74b4",
+   "sourceUrl": "https://images.unsplash.com/photo-1621905252507-b35492cc74b4",
+   "alt": "Electrician with safety helmet at a panel",
+   "tags": [
+    "electrical",
+    "fire"
+   ],
+   "files": {
+    "m": "assets/images/photos/electrician-2-m.webp",
+    "t": "assets/images/photos/electrician-2-t.webp",
+    "d": "assets/images/photos/electrician-2-d.webp"
+   }
+  }
+ },
+ "serviceMap": {
+  "services/home-interior/interior-style/": [
+   "living-rattan",
+   "living-arch",
+   "decor-corner",
+   "console-brass"
+  ],
+  "services/home-interior/wardrobes-and-loft/": [
+   "wardrobe-shelves",
+   "wardrobe-wood",
+   "bedroom-white",
+   "bedroom-timber"
+  ],
+  "services/home-interior/crockery-unit/": [
+   "kitchen-classic",
+   "living-sideboard",
+   "console-mirror",
+   "living-shelves"
+  ],
+  "services/home-interior/living-room-interior/": [
+   "living-modern",
+   "living-warm",
+   "living-airy",
+   "living-grey"
+  ],
+  "services/home-interior/electrical-and-plumbing-work/": [
+   "electrician",
+   "kitchen-sink",
+   "bath-tap",
+   "electrician-2"
+  ],
+  "services/home-interior/bathroom-interior/": [
+   "bath-shower",
+   "bath-stone",
+   "bath-tub",
+   "bath-white"
+  ],
+  "services/home-interior/wallpaper-design/": [
+   "wall-art",
+   "living-teal",
+   "living-navy",
+   "study-green"
+  ],
+  "services/home-interior/modular-kitchen-design/": [
+   "kitchen-lshape",
+   "kitchen-pendant",
+   "kitchen-island",
+   "kitchen-white"
+  ],
+  "services/home-interior/tv-unit/": [
+   "tv-shelves",
+   "living-grey",
+   "living-tv-wall",
+   "living-ceiling"
+  ],
+  "services/home-interior/outdoor-utility-area-space-planning/": [
+   "garden",
+   "exterior-day",
+   "exterior-tree",
+   "exterior-dusk"
+  ],
+  "services/home-interior/dining-room-interior/": [
+   "dining-green",
+   "dining-nook",
+   "dining-stair",
+   "living-dining"
+  ],
+  "services/home-interior/bed-room-interior/": [
+   "bedroom-soft",
+   "bedroom-dark",
+   "bedroom-classic",
+   "bedroom-blue"
+  ],
+  "services/home-interior/indoor-space-planning/": [
+   "plans",
+   "stair-living",
+   "staircase-light",
+   "study-green"
+  ],
+  "services/home-interior/home-painting-services/": [
+   "paint-roller",
+   "living-navy",
+   "bedroom-blue",
+   "study-green"
+  ],
+  "services/office-interior/glazing-cladding/": [
+   "glass-facade",
+   "glass-towers",
+   "conference-glazing",
+   "exterior-clad"
+  ],
+  "services/office-interior/false-ceiling/": [
+   "living-ceiling",
+   "office-corridor",
+   "restaurant-loft",
+   "office-hvac"
+  ],
+  "services/office-interior/flooring-designs/": [
+   "hallway-floor",
+   "office-green",
+   "chair-floor",
+   "stair-living"
+  ],
+  "services/office-interior/cctv/": [
+   "cctv",
+   "server-rack",
+   "office-corridor",
+   "patch-panel"
+  ],
+  "services/office-interior/access-control-system/": [
+   "smart-lock",
+   "glass-corridor",
+   "office-glass",
+   "exterior-door"
+  ],
+  "services/office-interior/havc-works/": [
+   "office-hvac",
+   "office-services",
+   "open-office",
+   "conference-city"
+  ],
+  "services/office-interior/door-system/": [
+   "exterior-door",
+   "glass-corridor",
+   "wardrobe-wood",
+   "carpentry"
+  ],
+  "services/office-interior/cabin-and-partitions/": [
+   "office-glass",
+   "glass-corridor",
+   "office-corridor",
+   "conference-glazing"
+  ],
+  "services/office-interior/wall-designs/": [
+   "living-modern",
+   "wall-art",
+   "living-gallery",
+   "boardroom"
+  ],
+  "services/office-interior/fire-and-safety/": [
+   "office-services",
+   "site-work",
+   "electrician-2",
+   "office-corridor"
+  ],
+  "services/office-interior/lights-works/": [
+   "pendant-black",
+   "meeting-pendants",
+   "restaurant",
+   "living-evening"
+  ],
+  "services/office-interior/network-control/": [
+   "patch-panel",
+   "server-rack",
+   "office-services",
+   "coworking"
+  ],
+  "services/office-interior/video-conferencing-works/": [
+   "boardroom",
+   "meeting-board",
+   "laptop-desk",
+   "auditorium"
+  ],
+  "services/commercial-interior/glazing-cladding/": [
+   "glass-facade",
+   "glass-towers",
+   "conference-glazing",
+   "exterior-clad"
+  ],
+  "services/commercial-interior/false-ceiling/": [
+   "living-ceiling",
+   "office-corridor",
+   "restaurant-loft",
+   "office-hvac"
+  ],
+  "services/commercial-interior/flooring-designs/": [
+   "hallway-floor",
+   "office-green",
+   "chair-floor",
+   "stair-living"
+  ],
+  "services/commercial-interior/cctv/": [
+   "cctv",
+   "server-rack",
+   "office-corridor",
+   "patch-panel"
+  ],
+  "services/commercial-interior/access-control-system/": [
+   "smart-lock",
+   "glass-corridor",
+   "office-glass",
+   "exterior-door"
+  ],
+  "services/commercial-interior/havc-works/": [
+   "office-hvac",
+   "office-services",
+   "open-office",
+   "conference-city"
+  ],
+  "services/commercial-interior/door-system/": [
+   "exterior-door",
+   "glass-corridor",
+   "wardrobe-wood",
+   "carpentry"
+  ],
+  "services/commercial-interior/cabin-and-partitions/": [
+   "office-glass",
+   "glass-corridor",
+   "office-corridor",
+   "conference-glazing"
+  ],
+  "services/commercial-interior/wall-designs/": [
+   "living-modern",
+   "wall-art",
+   "living-gallery",
+   "boardroom"
+  ],
+  "services/commercial-interior/fire-and-safety/": [
+   "office-services",
+   "site-work",
+   "electrician-2",
+   "office-corridor"
+  ],
+  "services/commercial-interior/lights-works/": [
+   "pendant-black",
+   "meeting-pendants",
+   "restaurant",
+   "living-evening"
+  ],
+  "services/commercial-interior/network-control/": [
+   "patch-panel",
+   "server-rack",
+   "office-services",
+   "coworking"
+  ],
+  "services/commercial-interior/video-conferencing-works/": [
+   "boardroom",
+   "meeting-board",
+   "laptop-desk",
+   "auditorium"
+  ]
+ },
+ "closestMatchNotes": {
+  "pooja shelves": "No dedicated pooja-unit photographs in the licensed set; consoles and niches (console-brass, console-mirror, console-plants) are used as closest match.",
+  "fire-and-safety": "Uses ceiling services and site safety images as closest match.",
+  "outdoor-utility-area-space-planning": "Uses garden and exterior photos as closest match.",
+  "havc-works": "Uses office ceiling-cassette and exposed-duct photos."
+ }
+}

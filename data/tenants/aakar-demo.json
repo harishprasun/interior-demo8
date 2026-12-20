@@ -1,0 +1,65 @@
+{
+ "slug": "aakar-demo",
+ "business": {
+  "businessName": "Aakar Interiors",
+  "tagline": "Spaces shaped around the way you live.",
+  "shortTag": "Interiors · Spaces · Craft",
+  "phone": "+91 00000 00001",
+  "whatsapp": "910000000001",
+  "email": "hello@example.com",
+  "address": "Add studio address, Anna Nagar, Chennai 600040",
+  "city": "Chennai",
+  "state": "Tamil Nadu",
+  "hours": "Mon – Sat, 10 AM – 7 PM",
+  "areasServed": [
+   "Chennai",
+   "Coimbatore",
+   "Madurai",
+   "Tiruchirappalli",
+   "Salem",
+   "Vellore"
+  ],
+  "mapQuery": "Anna Nagar, Chennai",
+  "mapsUrl": "",
+  "social": {
+   "facebook": "",
+   "instagram": "",
+   "youtube": "",
+   "pinterest": ""
+  }
+ },
+ "theme": {
+  "preset": "brass-ink",
+  "fonts": {
+   "display": "Marcellus",
+   "body": "Jost"
+  }
+ },
+ "menu": {
+  "visible": []
+ },
+ "sections": {
+  "hidden": []
+ },
+ "media": {
+  "showreelYoutube": ""
+ },
+ "quota": {
+  "images": 200,
+  "videos": 30,
+  "storageMB": 1024
+ },
+ "form": {
+  "endpoint": ""
+ },
+ "publish": {
+  "mode": "github",
+  "repo": "harishprasun/interior-demo8",
+  "branch": "main"
+ },
+ "admin": {
+  "salt": "4f8475aee269ef1b2b4dcf64fb4f7e0c",
+  "iter": 100000,
+  "hash": "559e9d4198eb64eee498ece9abde93650742311e8dc3592997a6b2cf903e870a"
+ }
+}

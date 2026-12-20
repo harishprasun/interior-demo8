@@ -1,0 +1,428 @@
+[
+ {
+  "path": "",
+  "title": "Aakar Interiors",
+  "key": "home",
+  "group": "Main"
+ },
+ {
+  "path": "about/",
+  "title": "About Us",
+  "key": "about",
+  "group": "Main"
+ },
+ {
+  "path": "team/",
+  "title": "Our Team",
+  "key": "about/team",
+  "group": "Main"
+ },
+ {
+  "path": "process/",
+  "title": "Our Process",
+  "key": "about/process",
+  "group": "Main"
+ },
+ {
+  "path": "testimonials/",
+  "title": "Testimonials",
+  "key": "about/testimonials",
+  "group": "Main"
+ },
+ {
+  "path": "pricing/",
+  "title": "Pricing & Packages",
+  "key": "about/pricing",
+  "group": "Main"
+ },
+ {
+  "path": "faq/",
+  "title": "Frequently Asked Questions",
+  "key": "about/faq",
+  "group": "Main"
+ },
+ {
+  "path": "blog/",
+  "title": "Blog",
+  "key": "about/blog",
+  "group": "Main"
+ },
+ {
+  "path": "blog/modular-kitchen-planning-guide/",
+  "title": "Planning a modular kitchen for Indian cooking",
+  "key": "blog/modular-kitchen-planning-guide",
+  "group": "Blog"
+ },
+ {
+  "path": "blog/choosing-wardrobe-materials/",
+  "title": "Choosing wardrobe materials and finishes",
+  "key": "blog/choosing-wardrobe-materials",
+  "group": "Blog"
+ },
+ {
+  "path": "blog/false-ceiling-guide/",
+  "title": "False ceilings: types, uses and common mistakes",
+  "key": "blog/false-ceiling-guide",
+  "group": "Blog"
+ },
+ {
+  "path": "services/",
+  "title": "Interior Services",
+  "key": "services",
+  "group": "Services"
+ },
+ {
+  "path": "services/home-interior/",
+  "title": "Home Interior Services",
+  "key": "home-interior",
+  "group": "Home Interior"
+ },
+ {
+  "path": "services/home-interior/interior-style/",
+  "title": "Interior Style",
+  "key": "home-interior/interior-style",
+  "group": "Home Interior"
+ },
+ {
+  "path": "services/home-interior/wardrobes-and-loft/",
+  "title": "Wardrobes And Loft",
+  "key": "home-interior/wardrobes-and-loft",
+  "group": "Home Interior"
+ },
+ {
+  "path": "services/home-interior/crockery-unit/",
+  "title": "Crockery Unit",
+  "key": "home-interior/crockery-unit",
+  "group": "Home Interior"
+ },
+ {
+  "path": "services/home-interior/living-room-interior/",
+  "title": "Living Room Interior",
+  "key": "home-interior/living-room-interior",
+  "group": "Home Interior"
+ },
+ {
+  "path": "services/home-interior/electrical-and-plumbing-work/",
+  "title": "Electrical and Plumbing Work",
+  "key": "home-interior/electrical-and-plumbing-work",
+  "group": "Home Interior"
+ },
+ {
+  "path": "services/home-interior/bathroom-interior/",
+  "title": "Bathroom Interior",
+  "key": "home-interior/bathroom-interior",
+  "group": "Home Interior"
+ },
+ {
+  "path": "services/home-interior/wallpaper-design/",
+  "title": "WallPaper Design",
+  "key": "home-interior/wallpaper-design",
+  "group": "Home Interior"
+ },
+ {
+  "path": "services/home-interior/modular-kitchen-design/",
+  "title": "Modular Kitchen Design",
+  "key": "home-interior/modular-kitchen-design",
+  "group": "Home Interior"
+ },
+ {
+  "path": "services/home-interior/tv-unit/",
+  "title": "TV Unit",
+  "key": "home-interior/tv-unit",
+  "group": "Home Interior"
+ },
+ {
+  "path": "services/home-interior/outdoor-utility-area-space-planning/",
+  "title": "Outdoor Utility Area Space Planning",
+  "key": "home-interior/outdoor-utility-area-space-planning",
+  "group": "Home Interior"
+ },
+ {
+  "path": "services/home-interior/dining-room-interior/",
+  "title": "Dining Room Interior",
+  "key": "home-interior/dining-room-interior",
+  "group": "Home Interior"
+ },
+ {
+  "path": "services/home-interior/bed-room-interior/",
+  "title": "Bed Room Interior",
+  "key": "home-interior/bed-room-interior",
+  "group": "Home Interior"
+ },
+ {
+  "path": "services/home-interior/indoor-space-planning/",
+  "title": "Indoor Space Planning",
+  "key": "home-interior/indoor-space-planning",
+  "group": "Home Interior"
+ },
+ {
+  "path": "services/home-interior/home-painting-services/",
+  "title": "Home Painting Services",
+  "key": "home-interior/home-painting-services",
+  "group": "Home Interior"
+ },
+ {
+  "path": "services/office-interior/",
+  "title": "Office Interior Services",
+  "key": "office-interior",
+  "group": "Office Interior"
+ },
+ {
+  "path": "services/office-interior/glazing-cladding/",
+  "title": "Glazing Cladding For Offices | Office Interior",
+  "key": "office-interior/glazing-cladding",
+  "group": "Office Interior"
+ },
+ {
+  "path": "services/office-interior/false-ceiling/",
+  "title": "False Ceiling For Offices | Office Interior",
+  "key": "office-interior/false-ceiling",
+  "group": "Office Interior"
+ },
+ {
+  "path": "services/office-interior/flooring-designs/",
+  "title": "Flooring Designs For Offices | Office Interior",
+  "key": "office-interior/flooring-designs",
+  "group": "Office Interior"
+ },
+ {
+  "path": "services/office-interior/cctv/",
+  "title": "CCTV For Offices | Office Interior",
+  "key": "office-interior/cctv",
+  "group": "Office Interior"
+ },
+ {
+  "path": "services/office-interior/access-control-system/",
+  "title": "Access Control System For Offices | Office Interior",
+  "key": "office-interior/access-control-system",
+  "group": "Office Interior"
+ },
+ {
+  "path": "services/office-interior/havc-works/",
+  "title": "HAVC Works For Offices | Office Interior",
+  "key": "office-interior/havc-works",
+  "group": "Office Interior"
+ },
+ {
+  "path": "services/office-interior/door-system/",
+  "title": "Door System For Offices | Office Interior",
+  "key": "office-interior/door-system",
+  "group": "Office Interior"
+ },
+ {
+  "path": "services/office-interior/cabin-and-partitions/",
+  "title": "Cabin And Partitions For Offices | Office Interior",
+  "key": "office-interior/cabin-and-partitions",
+  "group": "Office Interior"
+ },
+ {
+  "path": "services/office-interior/wall-designs/",
+  "title": "Wall Designs For Offices | Office Interior",
+  "key": "office-interior/wall-designs",
+  "group": "Office Interior"
+ },
+ {
+  "path": "services/office-interior/fire-and-safety/",
+  "title": "Fire and Safety For Offices | Office Interior",
+  "key": "office-interior/fire-and-safety",
+  "group": "Office Interior"
+ },
+ {
+  "path": "services/office-interior/lights-works/",
+  "title": "Lights Works For Offices | Office Interior",
+  "key": "office-interior/lights-works",
+  "group": "Office Interior"
+ },
+ {
+  "path": "services/office-interior/network-control/",
+  "title": "Network Control For Offices | Office Interior",
+  "key": "office-interior/network-control",
+  "group": "Office Interior"
+ },
+ {
+  "path": "services/office-interior/video-conferencing-works/",
+  "title": "Video Conferencing Works For Offices | Office Interior",
+  "key": "office-interior/video-conferencing-works",
+  "group": "Office Interior"
+ },
+ {
+  "path": "services/commercial-interior/",
+  "title": "Commercial Interior Services",
+  "key": "commercial-interior",
+  "group": "Commercial Interior"
+ },
+ {
+  "path": "services/commercial-interior/glazing-cladding/",
+  "title": "Glazing Cladding For Commercial Spaces | Commercial Interior",
+  "key": "commercial-interior/glazing-cladding",
+  "group": "Commercial Interior"
+ },
+ {
+  "path": "services/commercial-interior/false-ceiling/",
+  "title": "False Ceiling For Commercial Spaces | Commercial Interior",
+  "key": "commercial-interior/false-ceiling",
+  "group": "Commercial Interior"
+ },
+ {
+  "path": "services/commercial-interior/flooring-designs/",
+  "title": "Flooring Designs For Commercial Spaces | Commercial Interior",
+  "key": "commercial-interior/flooring-designs",
+  "group": "Commercial Interior"
+ },
+ {
+  "path": "services/commercial-interior/cctv/",
+  "title": "CCTV For Commercial Spaces | Commercial Interior",
+  "key": "commercial-interior/cctv",
+  "group": "Commercial Interior"
+ },
+ {
+  "path": "services/commercial-interior/access-control-system/",
+  "title": "Access Control System For Commercial Spaces | Commercial Interior",
+  "key": "commercial-interior/access-control-system",
+  "group": "Commercial Interior"
+ },
+ {
+  "path": "services/commercial-interior/havc-works/",
+  "title": "HAVC Works For Commercial Spaces | Commercial Interior",
+  "key": "commercial-interior/havc-works",
+  "group": "Commercial Interior"
+ },
+ {
+  "path": "services/commercial-interior/door-system/",
+  "title": "Door System For Commercial Spaces | Commercial Interior",
+  "key": "commercial-interior/door-system",
+  "group": "Commercial Interior"
+ },
+ {
+  "path": "services/commercial-interior/cabin-and-partitions/",
+  "title": "Cabin And Partitions For Commercial Spaces | Commercial Interior",
+  "key": "commercial-interior/cabin-and-partitions",
+  "group": "Commercial Interior"
+ },
+ {
+  "path": "services/commercial-interior/wall-designs/",
+  "title": "Wall Designs For Commercial Spaces | Commercial Interior",
+  "key": "commercial-interior/wall-designs",
+  "group": "Commercial Interior"
+ },
+ {
+  "path": "services/commercial-interior/fire-and-safety/",
+  "title": "Fire and Safety For Commercial Spaces | Commercial Interior",
+  "key": "commercial-interior/fire-and-safety",
+  "group": "Commercial Interior"
+ },
+ {
+  "path": "services/commercial-interior/lights-works/",
+  "title": "Lights Works For Commercial Spaces | Commercial Interior",
+  "key": "commercial-interior/lights-works",
+  "group": "Commercial Interior"
+ },
+ {
+  "path": "services/commercial-interior/network-control/",
+  "title": "Network Control For Commercial Spaces | Commercial Interior",
+  "key": "commercial-interior/network-control",
+  "group": "Commercial Interior"
+ },
+ {
+  "path": "services/commercial-interior/video-conferencing-works/",
+  "title": "Video Conferencing Works For Commercial Spaces | Commercial Interior",
+  "key": "commercial-interior/video-conferencing-works",
+  "group": "Commercial Interior"
+ },
+ {
+  "path": "projects/",
+  "title": "Projects",
+  "key": "projects",
+  "group": "Projects"
+ },
+ {
+  "path": "projects/warm-minimal-apartment/",
+  "title": "Warm Minimal Apartment",
+  "key": "projects/warm-minimal-apartment",
+  "group": "Projects"
+ },
+ {
+  "path": "projects/courtyard-villa/",
+  "title": "Courtyard Villa",
+  "key": "projects/courtyard-villa",
+  "group": "Projects"
+ },
+ {
+  "path": "projects/compact-2bhk/",
+  "title": "Compact Smart 2BHK",
+  "key": "projects/compact-2bhk",
+  "group": "Projects"
+ },
+ {
+  "path": "projects/tech-office/",
+  "title": "Glass & Timber Tech Office",
+  "key": "projects/tech-office",
+  "group": "Projects"
+ },
+ {
+  "path": "projects/neighbourhood-cafe/",
+  "title": "Neighbourhood Cafe",
+  "key": "projects/neighbourhood-cafe",
+  "group": "Projects"
+ },
+ {
+  "path": "projects/boutique-store/",
+  "title": "Boutique Fashion Store",
+  "key": "projects/boutique-store",
+  "group": "Projects"
+ },
+ {
+  "path": "gallery/",
+  "title": "Gallery",
+  "key": "gallery",
+  "group": "Main"
+ },
+ {
+  "path": "contact/",
+  "title": "Contact Us",
+  "key": "contact",
+  "group": "Main"
+ },
+ {
+  "path": "privacy-policy/",
+  "title": "Privacy Policy",
+  "key": "contact/privacy-policy",
+  "group": "Legal"
+ },
+ {
+  "path": "terms-and-conditions/",
+  "title": "Terms & Conditions",
+  "key": "contact/terms-and-conditions",
+  "group": "Legal"
+ },
+ {
+  "path": "cookie-policy/",
+  "title": "Cookie Policy",
+  "key": "cookie-policy",
+  "group": "Legal"
+ },
+ {
+  "path": "disclaimer/",
+  "title": "Disclaimer",
+  "key": "disclaimer",
+  "group": "Legal"
+ },
+ {
+  "path": "refund-and-return-policy/",
+  "title": "Refund & Return Policy",
+  "key": "refund-and-return-policy",
+  "group": "Legal"
+ },
+ {
+  "path": "image-credits/",
+  "title": "Image Credits",
+  "key": "image-credits",
+  "group": "Legal"
+ },
+ {
+  "path": "sitemap/",
+  "title": "Sitemap",
+  "key": "contact/sitemap",
+  "group": "Legal"
+ }
+]
